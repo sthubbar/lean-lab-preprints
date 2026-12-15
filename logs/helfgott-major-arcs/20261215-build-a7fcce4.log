@@ -1,0 +1,1381 @@
+✔ [5/43] Built Cache.Cli (482ms)
+✔ [6/43] Built Cache.Lean (510ms)
+✔ [7/43] Built Cache.Env (590ms)
+✔ [8/43] Built Cache.Cli:c.o (230ms)
+✔ [9/43] Built Cache.Lean:c.o (231ms)
+✔ [10/43] Built Cache.Env:c.o (231ms)
+✔ [11/43] Built Cache.Infra (437ms)
+✔ [12/43] Built Batteries.Tactic.OpenPrivate (1.2s)
+✔ [13/43] Built Cache.Infra:c.o (270ms)
+✔ [14/43] Built Cache.Location (648ms)
+✔ [15/43] Built Cache.Location:c.o (416ms)
+✔ [16/43] Built Cache.IO (1.5s)
+✔ [17/43] Built Batteries.Tactic.OpenPrivate:c.o (1.5s)
+✔ [18/43] Built Cache.Hashing (588ms)
+✔ [19/43] Built Cache.Hashing:c.o (854ms)
+✔ [20/43] Built Cache.IO:c.o (1.9s)
+✔ [21/43] Built Cache.Requests (1.0s)
+✔ [22/43] Built Cache.Marker (362ms)
+✔ [23/43] Built Cache.Marker:c.o (297ms)
+✔ [24/43] Built Cache.Upload.Rclone (739ms)
+✔ [25/43] Built Cache.Query (862ms)
+✔ [26/43] Built Cache.Upload.Curl (796ms)
+✔ [27/43] Built Cache.Upload.Rclone:c.o (422ms)
+✔ [28/43] Built Cache.Query:c.o (486ms)
+✔ [29/43] Built Cache.Upload.Curl:c.o (363ms)
+✔ [30/43] Built Cache.Upload.Azure (608ms)
+✔ [31/43] Built Cache.Warning (890ms)
+✔ [32/43] Built Cache.Upload.S3 (752ms)
+✔ [33/43] Built Cache.Upload.Azure:c.o (243ms)
+✔ [34/43] Built Cache.Upload.S3:c.o (508ms)
+✔ [35/43] Built Cache.Warning:c.o (544ms)
+✔ [36/43] Built Cache.Upload.Defs (511ms)
+✔ [37/43] Built Cache.Upload.Defs:c.o (246ms)
+✔ [38/43] Built Cache.Upload (430ms)
+✔ [39/43] Built Cache.Requests:c.o (3.8s)
+✔ [40/43] Built Cache.Upload:c.o (175ms)
+✔ [41/43] Built Cache.Main (950ms)
+✔ [42/43] Built Cache.Main:c.o (987ms)
+✔ [43/43] Built cache:exe (608ms)
+[36;1m! grep -A3 'depends on axioms' build.log | grep -q sorryAx[0m
+⚠ [9046/9090] Built LeanLab.PNTPort.StrongPNT.Auxiliary (3.3s)
+⚠ [9047/9090] Built LeanLab.PNTPort.StrongPNT.Mathlib.Analysis.SpecialFunctions.Log.Basic (2.7s)
+⚠ [9048/9090] Built LeanLab.PNTPort.LargeSieve.Basic (5.2s)
+⚠ [9049/9090] Built LeanLab.PNTPort.StrongPNT.Rectangle (7.3s)
+⚠ [9050/9090] Built LeanLab.PNTPort.StrongPNT.Sobolev (12s)
+⚠ [9051/9090] Built LeanLab.HelfgottMajor.PVOddSmall1122 (12s)
+info: LeanLab/HelfgottMajor/PVOddSmall1122.lean:147:0: 'LeanLab.HelfgottMajor.PVOddSmall1122.odd_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [9052/9090] Built LeanLab.PNTPort.StrongPNT.MellinCalculus (15s)
+⚠ [9053/9090] Built LeanLab.HelfgottMajor.PVAbsSinFourier1122 (12s)
+info: LeanLab/HelfgottMajor/PVAbsSinFourier1122.lean:149:0: 'LeanLab.HelfgottMajor.PVAbsSinFourier1122.four_sq_sub_one_ne' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: LeanLab/HelfgottMajor/PVAbsSinFourier1122.lean:150:0: 'LeanLab.HelfgottMajor.PVAbsSinFourier1122.coeff_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/PVAbsSinFourier1122.lean:151:0: 'LeanLab.HelfgottMajor.PVAbsSinFourier1122.abs_sin_fourier' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [9054/9095] Built LeanLab.HelfgottMajor.PVCosLower1122 (23s)
+info: LeanLab/HelfgottMajor/PVCosLower1122.lean:353:0: 'LeanLab.HelfgottMajor.PVCosLower1122.log_calc' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/PVCosLower1122.lean:354:0: 'LeanLab.HelfgottMajor.PVCosLower1122.cos_partial_lower_Icc' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/PVCosLower1122.lean:355:0: 'LeanLab.HelfgottMajor.PVCosLower1122.cos_partial_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/PVCosLower1122.lean:356:0: 'LeanLab.HelfgottMajor.PVCosLower1122.norm_one_sub_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/PVCosLower1122.lean:357:0: 'LeanLab.HelfgottMajor.PVCosLower1122.series_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/PVCosLower1122.lean:358:0: 'LeanLab.HelfgottMajor.PVCosLower1122.cos_series_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/PVCosLower1122.lean:359:0: 'LeanLab.HelfgottMajor.PVCosLower1122.dirichlet_cos_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/PVCosLower1122.lean:360:0: 'LeanLab.HelfgottMajor.PVCosLower1122.abs_cos_sum_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/PVCosLower1122.lean:361:0: 'LeanLab.HelfgottMajor.PVCosLower1122.cos_tail_abs_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [9055/9095] Built LeanLab.HelfgottMajor.Landau123 (20s)
+⚠ [9056/9095] Built LeanLab.PNTPort.LargeSieve.Dual (8.6s)
+⚠ [9057/9095] Built LeanLab.PNTPort.StrongPNT.Fourier (10s)
+⚠ [9058/9096] Built LeanLab.PNTPort.StrongPNT.Tactic.LinearCombinationPrime (3.7s)
+⚠ [9059/9096] Built LeanLab.HelfgottMajor.PVSec4Core1122 (10s)
+info: LeanLab/HelfgottMajor/PVSec4Core1122.lean:78:0: 'LeanLab.HelfgottMajor.PVSec4Core1122.abs_cos_sub_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/PVSec4Core1122.lean:79:0: 'LeanLab.HelfgottMajor.PVSec4Core1122.sec4_core_of_cos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/PVSec4Core1122.lean:80:0: 'LeanLab.HelfgottMajor.PVSec4Core1122.sec4_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [9060/9096] Built LeanLab.HelfgottMajor.ZetaRatio123 (29s)
+✔ [9061/9096] Built LeanLab.PNTPort.StrongPNT.EulerMaclaurin (3.7s)
+⚠ [9062/9096] Built LeanLab.PNTPort.StrongPNT.Tactic.AdditiveCombination (3.1s)
+✔ [9063/9100] Built LeanLab.PNTPort.LargeSieve.Farey (5.8s)
+✔ [9064/9100] Built LeanLab.HelfgottMajor.SPLIT_landau_residue_open_disk (6.6s)
+⚠ [9065/9102] Built LeanLab.PNTPort.StrongPNT.ZetaConj (3.5s)
+⚠ [9066/9102] Built LeanLab.PNTPort.LargeSieve.Parseval (5.5s)
+⚠ [9067/9102] Built LeanLab.PNTPort.StrongPNT.Mathlib.Algebra.Notation.Support (2.6s)
+⚠ [9068/9102] Built LeanLab.HelfgottMajor.PVLemmas1122 (12s)
+info: LeanLab/HelfgottMajor/PVLemmas1122.lean:159:0: 'LeanLab.HelfgottMajor.PVLemmas1122.harmonic_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/PVLemmas1122.lean:160:0: 'LeanLab.HelfgottMajor.PVLemmas1122.abs_sin_fourier' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/PVLemmas1122.lean:161:0: 'LeanLab.HelfgottMajor.PVLemmas1122.series_quarter' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/PVLemmas1122.lean:162:0: 'LeanLab.HelfgottMajor.PVLemmas1122.cos_partial_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/PVLemmas1122.lean:163:0: 'LeanLab.HelfgottMajor.PVLemmas1122.sin_sum_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/PVLemmas1122.lean:164:0: 'LeanLab.HelfgottMajor.PVLemmas1122.pomerance_lemma3' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/PVLemmas1122.lean:165:0: 'LeanLab.HelfgottMajor.PVLemmas1122.sec4_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/PVLemmas1122.lean:166:0: 'LeanLab.HelfgottMajor.PVLemmas1122.pomerance_sec4' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [9069/9102] Built LeanLab.PNTPort.StrongPNT.ResidueCalcOnRectangles (15s)
+⚠ [9070/9102] Built LeanLab.PNTPort.DirichletZF.Growth (5.7s)
+⚠ [9071/9106] Built LeanLab.HelfgottMajor.StripBound123 (64s)
+⚠ [9072/9108] Built LeanLab.PNTPort.LargeSieve.PrimeSieve (7.7s)
+⚠ [9073/9108] Built LeanLab.PNTPort.StrongPNT.SmoothExistence (4.4s)
+⚠ [9074/9111] Built LeanLab.PNTPort.LargeSieve.Multiplicative (15s)
+⚠ [9075/9111] Built LeanLab.ChenExplicit.GammaBounds (17s)
+⚠ [9076/9111] Built LeanLab.Helfgott2013.Conclusion (20s)
+⚠ [9077/9111] Built LeanLab.Dudek2014.Statements (10s)
+✔ [9078/9116] Built LeanLab.PNTPort.BV.PolyaVinogradov (13s)
+⚠ [9079/9117] Built LeanLab.Helfgott2013.GammaFine (16s)
+⚠ [9080/9117] Built LeanLab.HelfgottMajor.PVGauss715 (10s)
+⚠ [9081/9121] Built LeanLab.Common.Goldbach (9.7s)
+⚠ [9082/9121] Built LeanLab.PNTPort.StrongPNT.ZetaBounds (50s)
+⚠ [9083/9121] Built LeanLab.HelfgottMajor.PVEvenPolya1122 (8.9s)
+info: LeanLab/HelfgottMajor/PVEvenPolya1122.lean:53:0: 'LeanLab.HelfgottMajor.PVEvenPolya1122.isPrimitive_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/PVEvenPolya1122.lean:54:0: 'LeanLab.HelfgottMajor.PVEvenPolya1122.polya_initial_segment' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/PVEvenPolya1122.lean:55:0: 'LeanLab.HelfgottMajor.PVEvenPolya1122.inner_geometric' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [9084/9121] Built LeanLab.Helfgott2013.SectionSeven (30s)
+⚠ [9085/9121] Built LeanLab.HelfgottMajor.ZeroCount1623 (13s)
+warning: LeanLab/HelfgottMajor/ZeroCount1623.lean:100:8: declaration uses `sorry`
+⚠ [9086/9121] Built LeanLab.DERZ1997.Statements (7.6s)
+warning: LeanLab/DERZ1997/Statements.lean:28:8: declaration uses `sorry`
+warning: LeanLab/DERZ1997/Statements.lean:33:8: declaration uses `sorry`
+warning: LeanLab/DERZ1997/Statements.lean:39:8: declaration uses `sorry`
+⚠ [9087/9121] Built LeanLab.HelfgottMajor.BookP1617 (25s)
+⚠ [9088/9121] Built LeanLab.HelfgottMajor.PVTailAbel1122 (35s)
+info: LeanLab/HelfgottMajor/PVTailAbel1122.lean:515:0: 'LeanLab.HelfgottMajor.PVTailAbel1122.dual_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/PVTailAbel1122.lean:516:0: 'LeanLab.HelfgottMajor.PVTailAbel1122.tail_cot_sum_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/PVTailAbel1122.lean:517:0: 'LeanLab.HelfgottMajor.PVTailAbel1122.abel_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/PVTailAbel1122.lean:518:0: 'LeanLab.HelfgottMajor.PVTailAbel1122.csc_sum_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/PVTailAbel1122.lean:519:0: 'LeanLab.HelfgottMajor.PVTailAbel1122.csc_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/PVTailAbel1122.lean:520:0: 'LeanLab.HelfgottMajor.PVTailAbel1122.tail_V_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [9089/9121] Built LeanLab.HelfgottMajor.PVOddCot1122 (12s)
+info: LeanLab/HelfgottMajor/PVOddCot1122.lean:121:0: 'LeanLab.HelfgottMajor.PVOddCot1122.inv_exp_sub_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/PVOddCot1122.lean:122:0: 'LeanLab.HelfgottMajor.PVOddCot1122.geom_interval' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/PVOddCot1122.lean:123:0: 'LeanLab.HelfgottMajor.PVOddCot1122.inv_stdAddChar_sub_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/PVOddCot1122.lean:124:0: 'LeanLab.HelfgottMajor.PVOddCot1122.polya_interval_cot' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [9090/9121] Built LeanLab.Helfgott2013.SectionSevenB (14s)
+⚠ [9091/9121] Built LeanLab.GRHComputations.Statements (10s)
+warning: LeanLab/GRHComputations/Statements.lean:26:8: declaration uses `sorry`
+⚠ [9092/9121] Built LeanLab.PNTPort.StrongPNT.MediumPNT (86s)
+info: LeanLab/PNTPort/StrongPNT/MediumPNT.lean:3507:0: 'MediumPNT' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [9093/9121] Built LeanLab.HelfgottMajor.Assembly (38s)
+⚠ [9094/9121] Built LeanLab.HelfgottMajor.PVCotTail1122 (86s)
+info: LeanLab/HelfgottMajor/PVCotTail1122.lean:638:0: 'LeanLab.HelfgottMajor.PVCotTail1122.even_primitive_ge_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/PVCotTail1122.lean:639:0: 'LeanLab.HelfgottMajor.PVCotTail1122.tail_empty' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/PVCotTail1122.lean:640:0: 'LeanLab.HelfgottMajor.PVCotTail1122.budget_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/PVCotTail1122.lean:641:0: 'LeanLab.HelfgottMajor.PVCotTail1122.even_tail_dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/PVCotTail1122.lean:642:0: 'LeanLab.HelfgottMajor.PVCotTail1122.close_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/PVCotTail1122.lean:643:0: 'LeanLab.HelfgottMajor.PVCotTail1122.tail_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/PVCotTail1122.lean:644:0: 'LeanLab.HelfgottMajor.PVCotTail1122.cot_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [9095/9121] Built LeanLab.HelfgottMajor.PVOddTrunc1122 (89s)
+info: LeanLab/HelfgottMajor/PVOddTrunc1122.lean:1570:0: 'LeanLab.HelfgottMajor.PVOddTrunc1122.cot_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/PVOddTrunc1122.lean:1571:0: 'LeanLab.HelfgottMajor.PVOddTrunc1122.odd_cot_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/PVOddTrunc1122.lean:1572:0: 'LeanLab.HelfgottMajor.PVOddTrunc1122.odd_full_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/PVOddTrunc1122.lean:1573:0: 'LeanLab.HelfgottMajor.PVOddTrunc1122.remainder_core' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/PVOddTrunc1122.lean:1574:0: 'LeanLab.HelfgottMajor.PVOddTrunc1122.remainder_dyadic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/PVOddTrunc1122.lean:1575:0: 'LeanLab.HelfgottMajor.PVOddTrunc1122.remainder_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/PVOddTrunc1122.lean:1576:0: 'LeanLab.HelfgottMajor.PVOddTrunc1122.remainder_ge_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/PVOddTrunc1122.lean:1577:0: 'LeanLab.HelfgottMajor.PVOddTrunc1122.odd_truncated_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/PVOddTrunc1122.lean:1578:0: 'LeanLab.HelfgottMajor.PVOddTrunc1122.odd_truncated' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [9096/9121] Built LeanLab.HelfgottArcs.Statements (16s)
+warning: LeanLab/HelfgottArcs/Statements.lean:99:8: declaration uses `sorry`
+warning: LeanLab/HelfgottArcs/Statements.lean:103:8: declaration uses `sorry`
+warning: LeanLab/HelfgottArcs/Statements.lean:121:8: declaration uses `sorry`
+warning: LeanLab/HelfgottArcs/Statements.lean:128:8: declaration uses `sorry`
+warning: LeanLab/HelfgottArcs/Statements.lean:135:8: declaration uses `sorry`
+warning: LeanLab/HelfgottArcs/Statements.lean:143:8: declaration uses `sorry`
+warning: LeanLab/HelfgottArcs/Statements.lean:152:8: declaration uses `sorry`
+⚠ [9097/9121] Built LeanLab.HelfgottMajor.PVEvenTrunc1122 (16s)
+info: LeanLab/HelfgottMajor/PVEvenTrunc1122.lean:362:0: 'LeanLab.HelfgottMajor.PVEvenTrunc1122.norm_gauss_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/PVEvenTrunc1122.lean:363:0: 'LeanLab.HelfgottMajor.PVEvenTrunc1122.cot_pos_le_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/PVEvenTrunc1122.lean:364:0: 'LeanLab.HelfgottMajor.PVEvenTrunc1122.cos_sum_cot' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/PVEvenTrunc1122.lean:365:0: 'LeanLab.HelfgottMajor.PVEvenTrunc1122.e_int' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/PVEvenTrunc1122.lean:366:0: 'LeanLab.HelfgottMajor.PVEvenTrunc1122.e_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/PVEvenTrunc1122.lean:367:0: 'LeanLab.HelfgottMajor.PVEvenTrunc1122.cot_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/PVEvenTrunc1122.lean:368:0: 'LeanLab.HelfgottMajor.PVEvenTrunc1122.F_reflect' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/PVEvenTrunc1122.lean:369:0: 'LeanLab.HelfgottMajor.PVEvenTrunc1122.F_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/PVEvenTrunc1122.lean:370:0: 'LeanLab.HelfgottMajor.PVEvenTrunc1122.cot_head' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/PVEvenTrunc1122.lean:371:0: 'LeanLab.HelfgottMajor.PVEvenTrunc1122.cot_tail' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/PVEvenTrunc1122.lean:372:0: 'LeanLab.HelfgottMajor.PVEvenTrunc1122.initial_le_cot_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/PVEvenTrunc1122.lean:373:0: 'LeanLab.HelfgottMajor.PVEvenTrunc1122.even_truncated' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [9098/9124] Built LeanLab.HelfgottMajor.Gamma503 (18s)
+⚠ [9099/9125] Built LeanLab.PNTPort.Vinogradov.Basic (5.1s)
+⚠ [9100/9125] Built LeanLab.HelfgottMajor.PVParity715 (24s)
+info: LeanLab/HelfgottMajor/PVParity715.lean:266:0: 'LeanLab.HelfgottMajor.PVCases1122.interval_le_two_initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/PVParity715.lean:267:0: 'LeanLab.HelfgottMajor.PVCases1122.even_truncated' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/PVParity715.lean:268:0: 'LeanLab.HelfgottMajor.PVCases1122.even_initial' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/PVParity715.lean:269:0: 'LeanLab.HelfgottMajor.PVCases1122.odd_truncated' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/PVParity715.lean:270:0: 'LeanLab.HelfgottMajor.PVCases1122.odd_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/PVParity715.lean:271:0: 'LeanLab.HelfgottMajor.PVCases1122.odd_from_truncated' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/PVParity715.lean:272:0: 'LeanLab.HelfgottMajor.PVCases1122.pomerance_even_case' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/PVParity715.lean:273:0: 'LeanLab.HelfgottMajor.PVCases1122.pomerance_odd_case' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [9101/9125] Built LeanLab.PNTPort.Vinogradov.Block (14s)
+⚠ [9102/9125] Built LeanLab.PNTPort.BV.Vaughan (8.6s)
+⚠ [9103/9133] Built LeanLab.PNTPort.StrongPNT.StrongPNT (54s)
+info: LeanLab/PNTPort/StrongPNT/StrongPNT.lean:2034:0: 'StrongPNT' depends on axioms: [propext, choice, Quot.sound]
+⚠ [9104/9133] Built LeanLab.HelfgottMajor.PV420Split1122 (7.6s)
+info: LeanLab/HelfgottMajor/PV420Split1122.lean:89:0: 'LeanLab.HelfgottMajor.PV420Split1122.gauss_twist' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/PV420Split1122.lean:90:0: 'LeanLab.HelfgottMajor.PV420Split1122.norm_gauss' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/PV420Split1122.lean:91:0: 'LeanLab.HelfgottMajor.PV420Split1122.sum_reflect' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/PV420Split1122.lean:92:0: 'LeanLab.HelfgottMajor.PV420Split1122.gauss_twist_even' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/PV420Split1122.lean:93:0: 'LeanLab.HelfgottMajor.PV420Split1122.gauss_twist_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/PV420Split1122.lean:94:0: 'LeanLab.HelfgottMajor.PV420Split1122.polya_vinogradov_4_20' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [9105/9134] Built LeanLab.PNTPort.DirichletZF.LogDeriv (8.8s)
+⚠ [9106/9134] Built LeanLab.Dudek2014.Section22 (217s)
+⚠ [9107/9134] Built LeanLab.ChenExplicit.Statements (7.4s)
+⚠ [9108/9134] Built LeanLab.PNTPort.Vinogradov.Count (14s)
+✔ [9109/9140] Built LeanLab.HelfgottMajor.PVCases1122 (6.1s)
+⚠ [9110/9140] Built LeanLab.HelfgottMajor.PVLemmasWire1122 (8.2s)
+info: LeanLab/HelfgottMajor/PVLemmasWire1122.lean:120:0: 'LeanLab.HelfgottMajor.PVLemmasWire1122.sin_sum_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/PVLemmasWire1122.lean:121:0: 'LeanLab.HelfgottMajor.PVLemmasWire1122.pomerance_lemma3' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/PVLemmasWire1122.lean:122:0: 'LeanLab.HelfgottMajor.PVLemmasWire1122.pomerance_sec4' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/PVLemmasWire1122.lean:123:0: 'LeanLab.HelfgottMajor.PVLemmasWire1122.polya_vinogradov_4_20' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+⚠ [9111/9140] Built LeanLab.HeathBrown1985.Statements (6.3s)
+✔ [9112/9145] Built LeanLab.HelfgottMajor.Sec45 (15s)
+⚠ [9113/9145] Built LeanLab.HelfgottMajor.PVCotIdentity1122 (12s)
+info: LeanLab/HelfgottMajor/PVCotIdentity1122.lean:122:0: 'LeanLab.HelfgottMajor.PVCotIdentity1122.cos_eq_stdAddChar' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/PVCotIdentity1122.lean:123:0: 'LeanLab.HelfgottMajor.PVCotIdentity1122.cos_twist' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/PVCotIdentity1122.lean:124:0: 'LeanLab.HelfgottMajor.PVCotIdentity1122.sum_inv_eq_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/PVCotIdentity1122.lean:125:0: 'LeanLab.HelfgottMajor.PVCotIdentity1122.term_expand' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/PVCotIdentity1122.lean:126:0: 'LeanLab.HelfgottMajor.PVCotIdentity1122.cot_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [9114/9145] Built LeanLab.HelfgottMajor.PVOddCotBound1122 (17s)
+info: LeanLab/HelfgottMajor/PVOddCotBound1122.lean:291:0: 'LeanLab.HelfgottMajor.PVOddCotBound1122.cot_sum_fold' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/PVOddCotBound1122.lean:292:0: 'LeanLab.HelfgottMajor.PVOddCotBound1122.fold_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/PVOddCotBound1122.lean:293:0: 'LeanLab.HelfgottMajor.PVOddCotBound1122.odd_cot_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [9115/9145] Built LeanLab.PNTPort.BV.Characters (9.1s)
+⚠ [9116/9152] Built LeanLab.HeathBrown1985.Elementary (17s)
+⚠ [9117/9152] Built LeanLab.HelfgottMajor.Decomp510a (10s)
+⚠ [9118/9152] Built LeanLab.HelfgottMajor.PVOddLarge1122 (32s)
+info: LeanLab/HelfgottMajor/PVOddLarge1122.lean:725:0: 'LeanLab.HelfgottMajor.PVOddLarge1122.odd_head_fold' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/PVOddLarge1122.lean:726:0: 'LeanLab.HelfgottMajor.PVOddLarge1122.odd_tail_dual' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/PVOddLarge1122.lean:727:0: 'LeanLab.HelfgottMajor.PVOddLarge1122.odd_close' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/PVOddLarge1122.lean:728:0: 'LeanLab.HelfgottMajor.PVOddLarge1122.head_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/PVOddLarge1122.lean:729:0: 'LeanLab.HelfgottMajor.PVOddLarge1122.tail_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/PVOddLarge1122.lean:730:0: 'LeanLab.HelfgottMajor.PVOddLarge1122.interval_le_cot_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/PVOddLarge1122.lean:731:0: 'LeanLab.HelfgottMajor.PVOddLarge1122.odd_truncated_large' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [9119/9152] Built LeanLab.Routes.R0001Parseval (7.9s)
+⚠ [9120/9152] Built LeanLab.HelfgottMajor.PVEvenWire1122 (8.1s)
+info: LeanLab/HelfgottMajor/PVEvenWire1122.lean:110:0: 'LeanLab.HelfgottMajor.PVEvenWire1122.initial_le_cot_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/PVEvenWire1122.lean:111:0: 'LeanLab.HelfgottMajor.PVEvenWire1122.even_truncated' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/PVEvenWire1122.lean:112:0: 'LeanLab.HelfgottMajor.PVEvenWire1122.pomerance_even_case' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [9121/9154] Built LeanLab.PNTPort.BV.Decomp (6.9s)
+⚠ [9122/9156] Built LeanLab.HelfgottMajor.PVOddFold1122 (10s)
+info: LeanLab/HelfgottMajor/PVOddFold1122.lean:221:0: 'LeanLab.HelfgottMajor.PVOddFold1122.std_pow_add_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/PVOddFold1122.lean:222:0: 'LeanLab.HelfgottMajor.PVOddFold1122.cot_neg_val' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/PVOddFold1122.lean:223:0: 'LeanLab.HelfgottMajor.PVOddFold1122.pair_term' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/PVOddFold1122.lean:224:0: 'LeanLab.HelfgottMajor.PVOddFold1122.sum_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/PVOddFold1122.lean:225:0: 'LeanLab.HelfgottMajor.PVOddFold1122.norm_cos_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/PVOddFold1122.lean:226:0: 'LeanLab.HelfgottMajor.PVOddFold1122.G_reflect' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/PVOddFold1122.lean:227:0: 'LeanLab.HelfgottMajor.PVOddFold1122.sum_zmod_val' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/PVOddFold1122.lean:228:0: 'LeanLab.HelfgottMajor.PVOddFold1122.fold_range' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/PVOddFold1122.lean:229:0: 'LeanLab.HelfgottMajor.PVOddFold1122.cot_sum_fold' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [9123/9156] Built LeanLab.Routes.R0001Averaged (12s)
+⚠ [9124/9156] Built LeanLab.PNTPort.BV.Helpers (15s)
+ℹ [9125/9157] Built LeanLab.PNTPort.BV.TypeI (15s)
+info: LeanLab/PNTPort/BV/TypeI.lean:258:0: 'LeanLab.PNTPort.BV.typeI_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [9126/9157] Built LeanLab.VanDerCorput1939.Statements (10s)
+✔ [9127/9157] Built LeanLab.Routes.R0001Markov (8.2s)
+⚠ [9128/9157] Built LeanLab.HelfgottMajor.PVOddChainWire1122 (13s)
+info: LeanLab/HelfgottMajor/PVOddChainWire1122.lean:143:0: 'LeanLab.HelfgottMajor.PVOddChainWire1122.odd_cot_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/PVOddChainWire1122.lean:144:0: 'LeanLab.HelfgottMajor.PVOddChainWire1122.odd_full_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/PVOddChainWire1122.lean:145:0: 'LeanLab.HelfgottMajor.PVOddChainWire1122.odd_truncated' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/PVOddChainWire1122.lean:146:0: 'LeanLab.HelfgottMajor.PVOddChainWire1122.pomerance_odd_case' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [9129/9157] Built LeanLab.PNTPort.Vinogradov.Decomp (9.1s)
+✔ [9130/9157] Built LeanLab.PNTPort.BV.S4Blocks (8.3s)
+⚠ [9131/9157] Built LeanLab.VanDerCorput1939.Global (9.2s)
+⚠ [9132/9157] Built LeanLab.HelfgottMajor.PV420Wire1122 (9.5s)
+info: LeanLab/HelfgottMajor/PV420Wire1122.lean:44:0: 'LeanLab.HelfgottMajor.PV420Wire1122.polya_vinogradov_4_20' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [9133/9159] Built LeanLab.PNTPort.Vinogradov.TypeI (10s)
+⚠ [9134/9159] Built LeanLab.VanDerCorput1939.KBounds (8.1s)
+⚠ [9135/9162] Built LeanLab.HelfgottMajor.PVTailWire1122 (8.8s)
+info: LeanLab/HelfgottMajor/PVTailWire1122.lean:149:0: 'LeanLab.HelfgottMajor.PVTailWire1122.even_truncated' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/PVTailWire1122.lean:150:0: 'LeanLab.HelfgottMajor.PVTailWire1122.pomerance_even_case' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/PVTailWire1122.lean:151:0: 'LeanLab.HelfgottMajor.PVTailWire1122.odd_truncated' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/PVTailWire1122.lean:152:0: 'LeanLab.HelfgottMajor.PVTailWire1122.pomerance_odd_case' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/PVTailWire1122.lean:153:0: 'LeanLab.HelfgottMajor.PVTailWire1122.polya_vinogradov_4_20' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [9136/9162] Built LeanLab.PNTPort.PsiChi.SmoothedDirichlet (8.3s)
+⚠ [9137/9162] Built LeanLab.HeathBrown1985.Lemma2 (58s)
+⚠ [9138/9162] Built LeanLab.PNTPort.Vinogradov.TypeII (9.3s)
+⚠ [9139/9168] Built LeanLab.HelfgottMajor.PolyaVinogradov123 (6.2s)
+⚠ [9140/9169] Built LeanLab.PNTPort.DirichletZF.ThreeFourOne (6.1s)
+⚠ [9141/9169] Built LeanLab.HeathBrown1985.DivMoments (8.9s)
+✔ [9142/9169] Built LeanLab.PNTPort.DirichletZF.ZeroFree (11s)
+⚠ [9143/9169] Built LeanLab.PNTPort.PsiChi.Contour (19s)
+⚠ [9144/9169] Built LeanLab.HelfgottMajor.Residue123 (23s)
+✔ [9145/9169] Built LeanLab.PNTPort.DirichletZF.ZeroFreeReal (8.7s)
+⚠ [9146/9169] Built LeanLab.PNTPort.DirichletZF.Page (20s)
+✔ [9147/9169] Built LeanLab.PNTPort.DirichletZF.LogDerivStrip (14s)
+✔ [9148/9181] Built LeanLab.HelfgottMajor.SPLIT_residue_open_disk_nonvanishing_of_critical_line (10s)
+⚠ [9149/9188] Built LeanLab.PNTPort.DirichletZF.SiegelSign (7.0s)
+⚠ [9150/9190] Built LeanLab.PNTPort.BV.TypeIIAux (50s)
+⚠ [9151/9193] Built LeanLab.PNTPort.DirichletZF.NearOne (12s)
+✔ [9152/9193] Built LeanLab.PNTPort.StrongPNT.Bridge (9.6s)
+⚠ [9153/9194] Built LeanLab.PNTPort.DirichletZF.ZeroFreeAll (30s)
+⚠ [9154/9199] Built LeanLab.ChebyshevExplicit.Psi30 (16s)
+⚠ [9155/9202] Built LeanLab.PNTSieve.AuxResults (7.3s)
+⚠ [9156/9202] Built LeanLab.PNTSieve.Basic (5.9s)
+⚠ [9157/9202] Built LeanLab.PNTPort.DirichletZF.Exceptional (27s)
+⚠ [9158/9202] Built LeanLab.PNTPort.Vinogradov.TypeIIBound (33s)
+⚠ [9159/9202] Built LeanLab.PNTPort.BVMax.CoprimeHarm (8.9s)
+✔ [9160/9202] Built LeanLab.PNTSieve.Selberg (8.8s)
+⚠ [9161/9202] Built LeanLab.PNTPort.DirichletZF.SiegelTaylor (6.1s)
+✔ [9162/9204] Built LeanLab.PNTPort.DirichletZF.RealZero (5.7s)
+✔ [9163/9210] Built LeanLab.PNTPort.DirichletZF.LogDerivStripZF (12s)
+⚠ [9164/9210] Built LeanLab.PNTSieve.SelbergBounds (6.7s)
+⚠ [9165/9210] Built LeanLab.PNTPort.DirichletZF.SiegelG (5.6s)
+✔ [9166/9210] Built LeanLab.PNTPort.PsiChi.Assembly (14s)
+⚠ [9167/9210] Built LeanLab.PNTSieve.BrunTitchmarsh (8.8s)
+✔ [9168/9213] Built LeanLab.HelfgottMajor.SPLIT_residue_finite_period_supply (112s)
+✔ [9169/9213] Built LeanLab.PNTPort.Vinogradov.Final (33s)
+⚠ [9170/9220] Built LeanLab.PNTPort.DirichletZF.SiegelBounds (7.3s)
+⚠ [9171/9222] Built LeanLab.PNTSieve.BrunTitchmarshAP (13s)
+✔ [9172/9222] Built LeanLab.PNTPort.Vinogradov.MinorArcs (12s)
+⚠ [9173/9222] Built LeanLab.PNTPort.DirichletZF.U1482Jensen (19s)
+info: LeanLab/PNTPort/DirichletZF/U1482Jensen.lean:367:0: 'LeanLab.PNTPort.DirichletZF.U1482.jensen_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/PNTPort/DirichletZF/U1482Jensen.lean:368:0: 'LeanLab.PNTPort.DirichletZF.U1482.mem_ball_of_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/PNTPort/DirichletZF/U1482Jensen.lean:369:0: 'LeanLab.PNTPort.DirichletZF.U1482.sphere_re_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/PNTPort/DirichletZF/U1482Jensen.lean:370:0: 'LeanLab.PNTPort.DirichletZF.U1482.rw_count_L' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/PNTPort/DirichletZF/U1482Jensen.lean:371:0: 'LeanLab.PNTPort.DirichletZF.U1482.gZ_analyticAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/PNTPort/DirichletZF/U1482Jensen.lean:372:0: 'LeanLab.PNTPort.DirichletZF.U1482.ord_gZ_enat' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/PNTPort/DirichletZF/U1482Jensen.lean:373:0: 'LeanLab.PNTPort.DirichletZF.U1482.gZ_cen_ne' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/PNTPort/DirichletZF/U1482Jensen.lean:374:0: 'LeanLab.PNTPort.DirichletZF.U1482.rw_count_zeta' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [9174/9224] Built LeanLab.PNTPort.DirichletZF.Estermann (34s)
+⚠ [9175/9224] Built LeanLab.PNTPort.Vinogradov.TernaryCircle (9.8s)
+⚠ [9176/9224] Built LeanLab.PNTPort.Vinogradov.MajorArc (24s)
+⚠ [9177/9224] Built LeanLab.HelfgottMajor.Ray640 (8.6s)
+⚠ [9178/9224] Built LeanLab.PNTPort.Vinogradov.TernaryMajor (9.0s)
+⚠ [9179/9224] Built LeanLab.HelfgottMajor.SPLIT_Gaussian123Base_residue_log_derivative_bound (55s)
+warning: LeanLab/HelfgottMajor/SPLIT_Gaussian123Base_residue_log_derivative_bound.lean:749:8: declaration uses `sorry`
+⚠ [9180/9226] Built LeanLab.HelfgottMajor.Decomp511b (15s)
+✔ [9181/9230] Built LeanLab.PNTPort.DirichletZF.SiegelPair (31s)
+⚠ [9182/9230] Built LeanLab.HelfgottMajor.BookL1614 (13s)
+⚠ [9183/9232] Built LeanLab.PNTPort.Vinogradov.TernaryArcs (19s)
+✔ [9184/9238] Built LeanLab.PNTPort.DirichletZF.SiegelSigns (6.3s)
+⚠ [9185/9238] Built LeanLab.HelfgottMajor.BookT141 (17s)
+⚠ [9186/9241] Built LeanLab.PNTPort.DirichletZF.SiegelLift (6.8s)
+⚠ [9187/9241] Built LeanLab.HelfgottMajor.BookT143 (17s)
+⚠ [9188/9244] Built LeanLab.VanDerCorput1939.Unweight (59s)
+⚠ [9189/9245] Built LeanLab.PNTPort.Vinogradov.TernaryAssembly (34s)
+⚠ [9190/9245] Built LeanLab.HelfgottMajor.Gamma431 (5.2s)
+⚠ [9191/9245] Built LeanLab.HelfgottMajor.HalfMoment389 (10s)
+⚠ [9192/9245] Built LeanLab.PNTPort.DirichletZF.Siegel (19s)
+⚠ [9193/9245] Built LeanLab.HelfgottMajor.BookE (16s)
+⚠ [9194/9246] Built LeanLab.HelfgottMajor.Prep1121A33Cells (42s)
+⚠ [9195/9246] Built LeanLab.PNTPort.Vinogradov.SingSeries (7.4s)
+⚠ [9196/9246] Built LeanLab.PNTPort.PsiChi.ZeroHyp (4.2s)
+⚠ [9197/9247] Built LeanLab.HelfgottMajor.LogMoment431 (8.1s)
+⚠ [9198/9247] Built LeanLab.HelfgottMajor.Decomp454b (9.4s)
+⚠ [9199/9247] Built LeanLab.HelfgottMajor.BookL1523 (21s)
+✔ [9200/9247] Built LeanLab.HelfgottMajor.Prep1121A33Window (21s)
+⚠ [9201/9253] Built LeanLab.PNTPort.Vinogradov.SingPos (15s)
+⚠ [9202/9253] Built LeanLab.HelfgottMajor.TailIntegral123 (42s)
+⚠ [9203/9253] Built LeanLab.PNTPort.PsiChi.Unsmooth (23s)
+⚠ [9204/9254] Built LeanLab.VanDerCorput1939.SingLimit (20s)
+⚠ [9205/9254] Built LeanLab.HelfgottMajor.SPLIT_book_gamma_remainder_budget (13s)
+⚠ [9206/9254] Built LeanLab.HelfgottMajor.Prep1122BinetSplit (38s)
+info: LeanLab/HelfgottMajor/Prep1122BinetSplit.lean:1215:0: 'LeanLab.HelfgottMajor.Prep1122BinetSplit.sine_planck' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [9207/9254] Built LeanLab.HelfgottMajor.Decomp454c (2.9s)
+⚠ [9208/9260] Built LeanLab.PNTPort.ZetaZeros.GammaBounds (14s)
+✔ [9209/9266] Built LeanLab.HelfgottMajor.SPLIT_book_opposite_mellin_positive_of_contour (9.8s)
+⚠ [9210/9266] Built LeanLab.HelfgottMajor.ContourKernel669 (51s)
+✔ [9211/9274] Built LeanLab.HelfgottMajor.MainHyps123 (7.4s)
+⚠ [9212/9283] Built LeanLab.HelfgottMajor.GaussianError681 (7.1s)
+✔ [9213/9286] Built LeanLab.HelfgottMajor.Sec48 (26s)
+⚠ [9214/9286] Built LeanLab.HardyLittlewood1923.GammaVertical (11s)
+info: LeanLab/HardyLittlewood1923/GammaVertical.lean:277:0: 'LeanLab.HardyLittlewood1923.Task52.gamma_half_abs' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HardyLittlewood1923/GammaVertical.lean:278:0: 'LeanLab.HardyLittlewood1923.Task52.norm_gammaNormalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HardyLittlewood1923/GammaVertical.lean:279:0: 'LeanLab.HardyLittlewood1923.Task52.height_arg_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HardyLittlewood1923/GammaVertical.lean:280:0: 'LeanLab.HardyLittlewood1923.Task52.gammaNormalized_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HardyLittlewood1923/GammaVertical.lean:281:0: 'LeanLab.HardyLittlewood1923.Task52.gammaNormalized_three_half' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: LeanLab/HardyLittlewood1923/GammaVertical.lean:282:0: 'LeanLab.HardyLittlewood1923.Task52.gammaNormalized_differentiable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: LeanLab/HardyLittlewood1923/GammaVertical.lean:283:0: 'LeanLab.HardyLittlewood1923.Task52.gammaNormalized_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HardyLittlewood1923/GammaVertical.lean:284:0: 'LeanLab.HardyLittlewood1923.Task52.arg_eq_arctan_of_re_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HardyLittlewood1923/GammaVertical.lean:285:0: 'LeanLab.HardyLittlewood1923.Task52.height_arctan_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HardyLittlewood1923/GammaVertical.lean:286:0: 'LeanLab.HardyLittlewood1923.Task52.height_arg_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HardyLittlewood1923/GammaVertical.lean:287:0: 'LeanLab.HardyLittlewood1923.Task52.gamma_vertical' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HardyLittlewood1923/GammaVertical.lean:288:0: 'LeanLab.HardyLittlewood1923.Task52.gamma_kernel_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HardyLittlewood1923/GammaVertical.lean:289:0: 'LeanLab.HardyLittlewood1923.Task52.kernel_decay_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [9215/9286] Built LeanLab.HelfgottMajor.Lemma41Terms (10s)
+⚠ [9216/9286] Built LeanLab.RamareSaouter2003.Stirling518 (19s)
+info: LeanLab/RamareSaouter2003/Stirling518.lean:427:0: 'LeanLab.RamareSaouter2003.Stirling518.fract_on_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/RamareSaouter2003/Stirling518.lean:428:0: 'LeanLab.RamareSaouter2003.Stirling518.bernoulli_weight_intervalIntegrable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: LeanLab/RamareSaouter2003/Stirling518.lean:429:0: 'LeanLab.RamareSaouter2003.Stirling518.bernoulli_parts_unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/RamareSaouter2003/Stirling518.lean:430:0: 'LeanLab.RamareSaouter2003.Stirling518.bernoulli_parts' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/RamareSaouter2003/Stirling518.lean:431:0: 'LeanLab.RamareSaouter2003.Stirling518.shift_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/RamareSaouter2003/Stirling518.lean:432:0: 'LeanLab.RamareSaouter2003.Stirling518.inv_shift_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/RamareSaouter2003/Stirling518.lean:433:0: 'LeanLab.RamareSaouter2003.Stirling518.inv_shift_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/RamareSaouter2003/Stirling518.lean:434:0: 'LeanLab.RamareSaouter2003.Stirling518.finite_bernoulli_remainder' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: LeanLab/RamareSaouter2003/Stirling518.lean:435:0: 'LeanLab.RamareSaouter2003.Stirling518.shift_log_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/RamareSaouter2003/Stirling518.lean:436:0: 'LeanLab.RamareSaouter2003.Stirling518.shift_log_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/RamareSaouter2003/Stirling518.lean:437:0: 'LeanLab.RamareSaouter2003.Stirling518.shift_log_primitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/RamareSaouter2003/Stirling518.lean:438:0: 'LeanLab.RamareSaouter2003.Stirling518.finite_sum_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/RamareSaouter2003/Stirling518.lean:439:0: 'LeanLab.RamareSaouter2003.Stirling518.log_factorial_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/RamareSaouter2003/Stirling518.lean:440:0: 'LeanLab.RamareSaouter2003.Stirling518.logarithmic_endpoint_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: LeanLab/RamareSaouter2003/Stirling518.lean:441:0: 'LeanLab.RamareSaouter2003.Stirling518.inv_shift_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/RamareSaouter2003/Stirling518.lean:442:0: 'LeanLab.RamareSaouter2003.Stirling518.integrable_shifted_four' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: LeanLab/RamareSaouter2003/Stirling518.lean:443:0: 'LeanLab.RamareSaouter2003.Stirling518.fourth_kernel_integrable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: LeanLab/RamareSaouter2003/Stirling518.lean:444:0: 'LeanLab.RamareSaouter2003.Stirling518.arg_upper_half_plane' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [9217/9292] Built LeanLab.HelfgottMajor.BookZeroSplit1122 (17s)
+warning: LeanLab/HelfgottMajor/BookZeroSplit1122.lean:37:8: declaration uses `sorry`
+warning: LeanLab/HelfgottMajor/BookZeroSplit1122.lean:56:8: declaration uses `sorry`
+warning: LeanLab/HelfgottMajor/BookZeroSplit1122.lean:66:8: declaration uses `sorry`
+warning: LeanLab/HelfgottMajor/BookZeroSplit1122.lean:74:8: declaration uses `sorry`
+info: LeanLab/HelfgottMajor/BookZeroSplit1122.lean:191:0: 'LeanLab.HelfgottMajor.BookZeroSplit1122.book_zero_count_assembled' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+info: LeanLab/HelfgottMajor/BookZeroSplit1122.lean:192:0: 'LeanLab.HelfgottMajor.BookZeroSplit1122.zeta_case' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/BookZeroSplit1122.lean:193:0: 'LeanLab.HelfgottMajor.BookZeroSplit1122.bookMain_one_band' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/BookZeroSplit1122.lean:194:0: 'LeanLab.HelfgottMajor.BookZeroSplit1122.log_25_5_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [9218/9292] Built LeanLab.HardyLittlewood1923.GammaIntegrable (11s)
+info: LeanLab/HardyLittlewood1923/GammaIntegrable.lean:93:0: 'LeanLab.HardyLittlewood1923.Task52.integrable_exp_envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HardyLittlewood1923/GammaIntegrable.lean:94:0: 'LeanLab.HardyLittlewood1923.Task52.gamma_kernel_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [9219/9292] Built LeanLab.HelfgottMajor.StieltjesCount748 (11s)
+⚠ [9220/9292] Built LeanLab.HardyLittlewood1923.ExponentialMellin (9.9s)
+info: LeanLab/HardyLittlewood1923/ExponentialMellin.lean:45:0: 'LeanLab.HardyLittlewood1923.Task52.gamma_mellin_inverse' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [9221/9296] Built LeanLab.RamareSaouter2003.Decomp579c (30s)
+info: LeanLab/RamareSaouter2003/Decomp579c.lean:570:0: 'LeanLab.RamareSaouter2003.Decomp579c.periodicB4_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/RamareSaouter2003/Decomp579c.lean:571:0: 'LeanLab.RamareSaouter2003.Decomp579c.arctan_cubic_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/RamareSaouter2003/Decomp579c.lean:573:0: 'LeanLab.RamareSaouter2003.Decomp579c.real_stirling_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/RamareSaouter2003/Decomp579c.lean:574:0: 'LeanLab.RamareSaouter2003.Decomp579c.stirling_remainder_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: LeanLab/RamareSaouter2003/Decomp579c.lean:575:0: 'LeanLab.RamareSaouter2003.Decomp579c.real_error_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/RamareSaouter2003/Decomp579c.lean:576:0: 'LeanLab.RamareSaouter2003.Decomp579c.exponential_relative' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/RamareSaouter2003/Decomp579c.lean:577:0: 'LeanLab.RamareSaouter2003.Decomp579c.gamma_relative' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/RamareSaouter2003/Decomp579c.lean:579:0: 'LeanLab.RamareSaouter2003.Decomp579c.shifted_inverse_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/RamareSaouter2003/Decomp579c.lean:580:0: 'LeanLab.RamareSaouter2003.Decomp579c.fourth_kernel_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/RamareSaouter2003/Decomp579c.lean:582:0: 'LeanLab.RamareSaouter2003.Decomp579c.gamma_log_norm_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/RamareSaouter2003/Decomp579c.lean:583:0: 'LeanLab.RamareSaouter2003.Decomp579c.gamma_seq_log_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/RamareSaouter2003/Decomp579c.lean:585:0: 'LeanLab.RamareSaouter2003.Decomp579c.real_error_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/RamareSaouter2003/Decomp579c.lean:586:0: 'LeanLab.RamareSaouter2003.Decomp579c.reciprocal_cube_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/RamareSaouter2003/Decomp579c.lean:587:0: 'LeanLab.RamareSaouter2003.Decomp579c.corrected_real_error_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: LeanLab/RamareSaouter2003/Decomp579c.lean:589:0: 'LeanLab.RamareSaouter2003.Decomp579c.periodicB4_eq_mathlib' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/RamareSaouter2003/Decomp579c.lean:591:0: 'LeanLab.RamareSaouter2003.Decomp579c.gamma_horizontal_log_derivative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: LeanLab/RamareSaouter2003/Decomp579c.lean:593:0: 'LeanLab.RamareSaouter2003.Decomp579c.gamma_horizontal_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: LeanLab/RamareSaouter2003/Decomp579c.lean:595:0: 'LeanLab.RamareSaouter2003.Decomp579c.shifted_log_norm_derivative' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: LeanLab/RamareSaouter2003/Decomp579c.lean:596:0: 'LeanLab.RamareSaouter2003.Decomp579c.finite_log_norm_euler' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/RamareSaouter2003/Decomp579c.lean:597:0: 'LeanLab.RamareSaouter2003.Decomp579c.gamma_log_norm_stirling' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [9222/9298] Built LeanLab.HardyLittlewood1923.ComplexGammaLaplace (10s)
+info: LeanLab/HardyLittlewood1923/ComplexGammaLaplace.lean:90:0: 'LeanLab.HardyLittlewood1923.Task52.gammaLaplace_continuousOn' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: LeanLab/HardyLittlewood1923/ComplexGammaLaplace.lean:91:0: 'LeanLab.HardyLittlewood1923.Task52.gammaLaplace_integrable' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HardyLittlewood1923/ComplexGammaLaplace.lean:92:0: 'LeanLab.HardyLittlewood1923.Task52.gammaLaplace_differentiable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [9223/9298] Built LeanLab.HardyLittlewood1923.ComplexGammaIdentity (9.7s)
+info: LeanLab/HardyLittlewood1923/ComplexGammaIdentity.lean:88:0: 'LeanLab.HardyLittlewood1923.Task52.gammaLaplace_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HardyLittlewood1923/ComplexGammaIdentity.lean:89:0: 'LeanLab.HardyLittlewood1923.Task52.gamma_inverse_complex' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [9224/9298] Built LeanLab.HelfgottMajor.DQPhaseLowerBound (97s)
+✔ [9225/9298] Built LeanLab.HelfgottMajor.SPLIT_book_error_le_log (7.3s)
+⚠ [9226/9317] Built LeanLab.HelfgottMajor.SPLIT_book_tail_ratio_mul_cutoff (3.5s)
+⚠ [9227/9317] Built LeanLab.PNTPort.PsiChi.Final (127s)
+⚠ [9228/9326] Built LeanLab.HelfgottMajor.SPLIT_S16OneSided_821 (8.9s)
+⚠ [9229/9327] Built LeanLab.HelfgottMajor.Fourier431 (8.0s)
+✔ [9230/9332] Built LeanLab.HelfgottMajor.SPLIT_book_tail_pair_middle_exp (48s)
+⚠ [9231/9335] Built LeanLab.Linnik.ExplicitFormula.Defs (11s)
+⚠ [9232/9336] Built LeanLab.PNTPort.PsiChi.SiegelWalfisz (27s)
+⚠ [9233/9336] Built LeanLab.HelfgottMajor.IntegralCells680 (13s)
+✔ [9234/9337] Built LeanLab.PNTPort.Vinogradov.MajorArcUncond (11s)
+⚠ [9235/9337] Built LeanLab.HelfgottMajor.Contour472 (15s)
+info: LeanLab/HelfgottMajor/Contour472.lean:211:0: 'LeanLab.HelfgottMajor.Contour472.log_square_tail_derivative' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/Contour472.lean:212:0: 'LeanLab.HelfgottMajor.Contour472.log_square_tail_primitive_tendsto' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: LeanLab/HelfgottMajor/Contour472.lean:213:0: 'LeanLab.HelfgottMajor.Contour472.log_square_tail_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/Contour472.lean:214:0: 'LeanLab.HelfgottMajor.Contour472.log_square_tail_four_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/Contour472.lean:215:0: 'LeanLab.HelfgottMajor.Contour472.cauchy_kernel_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/Contour472.lean:216:0: 'LeanLab.HelfgottMajor.Contour472.scalar_contour_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/Contour472.lean:217:0: 'LeanLab.HelfgottMajor.Contour472.contour_energy_of_log_envelope' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+✔ [9236/9337] Built LeanLab.PNTPort.ZetaZeros.Digamma (40s)
+⚠ [9237/9337] Built LeanLab.HelfgottMajor.DQSaddleSegmentBound (135s)
+info: LeanLab/HelfgottMajor/DQSaddleSegmentBound.lean:1065:0: 'LeanLab.HelfgottMajor.DQSaddleSegmentBound.gaussian_initial_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: LeanLab/HelfgottMajor/DQSaddleSegmentBound.lean:1066:0: 'LeanLab.HelfgottMajor.DQSaddleSegmentBound.piece_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/DQSaddleSegmentBound.lean:1067:0: 'LeanLab.HelfgottMajor.DQSaddleSegmentBound.saddle_segment_bound_of_leaves' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+⚠ [9238/9341] Built LeanLab.HardyLittlewood1923.APSums (93s)
+✔ [9239/9341] Built LeanLab.PNTPort.Vinogradov.TernaryUncond (14s)
+⚠ [9240/9341] Built LeanLab.HelfgottMajor.Prep1121VIPiecesLow (86s)
+⚠ [9241/9341] Built LeanLab.HelfgottMajor.LogIntegral680 (14s)
+⚠ [9242/9341] Built LeanLab.HelfgottMajor.Radius669 (12s)
+info: LeanLab/HelfgottMajor/Radius669.lean:70:0: 'LeanLab.HelfgottMajor.Radius669.saddleRadius_le_sqrt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/Radius669.lean:71:0: 'LeanLab.HelfgottMajor.Radius669.a33_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [9243/9341] Built LeanLab.HelfgottMajor.Prep1121DLogWeight (40s)
+info: LeanLab/HelfgottMajor/Prep1121DLogWeight.lean:331:0: 'LeanLab.HelfgottMajor.Prep1121DLogWeight.hasDerivAt_param' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/Prep1121DLogWeight.lean:332:0: 'LeanLab.HelfgottMajor.Prep1121DLogWeight.tendsto_param' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/Prep1121DLogWeight.lean:333:0: 'LeanLab.HelfgottMajor.Prep1121DLogWeight.integral_log_weight' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+✔ [9244/9341] Built LeanLab.HardyLittlewood1923.APPow (57s)
+⚠ [9245/9341] Built LeanLab.PNTPort.ZetaZeros.Digamma2 (70s)
+⚠ [9246/9342] Built LeanLab.HelfgottMajor.Prep1121VIPiecesHigh (164s)
+✔ [9247/9343] Built LeanLab.Linnik.ExplicitFormula.LeftHalf (17s)
+⚠ [9248/9344] Built LeanLab.HelfgottMajor.Decomp639Contour (33s)
+info: LeanLab/HelfgottMajor/Decomp639Contour.lean:506:0: 'LeanLab.HelfgottMajor.Decomp639Contour.saddle_segment_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [9249/9344] Built LeanLab.HelfgottMajor.Prep1121VIIntegral (20s)
+⚠ [9250/9344] Built LeanLab.HelfgottMajor.Prep1121VIPointwiseA (13s)
+⚠ [9251/9346] Built LeanLab.PNTPort.Vinogradov.TernaryAsymp (58s)
+⚠ [9252/9347] Built LeanLab.HelfgottMajor.Decomp511a (20s)
+✔ [9253/9347] Built LeanLab.HelfgottMajor.Prep1121DLineCont (11s)
+✔ [9254/9347] Built LeanLab.HelfgottMajor.LegacyLeftHalf681 (17s)
+✔ [9255/9347] Built LeanLab.PNTPort.Vinogradov.TernaryLower (25s)
+⚠ [9256/9347] Built LeanLab.HelfgottMajor.Decomp503a (33s)
+⚠ [9257/9355] Built LeanLab.HelfgottMajor.SPLIT_tail_window_book_mellin_neg (64s)
+⚠ [9258/9355] Built LeanLab.PNTPort.ZetaZeros.Count (18s)
+⚠ [9259/9355] Built LeanLab.HelfgottMajor.Decomp526Energy (31s)
+⚠ [9260/9362] Built LeanLab.PNTPort.ZetaZeros.Sym (5.4s)
+⚠ [9261/9362] Built LeanLab.PNTPort.ZetaZeros.LocalPF (13s)
+⚠ [9262/9362] Built LeanLab.PNTPort.ExplicitPsi1.Merom (9.7s)
+✔ [9263/9362] Built LeanLab.VanDerCorput1939.Vinogradov1Proof (123s)
+⚠ [9264/9365] Built LeanLab.PNTPort.ZetaZeros.GoodHeight (27s)
+✔ [9265/9365] Built LeanLab.PNTPort.ExplicitPsi1.Residues (11s)
+⚠ [9266/9366] Built LeanLab.HelfgottMajor.Prep1121VIPointwise (138s)
+⚠ [9267/9366] Built LeanLab.PNTPort.ExplicitPsi1.ZeroSum (12s)
+✔ [9268/9370] Built LeanLab.HelfgottMajor.WeightedMoment389 (11s)
+⚠ [9269/9370] Built LeanLab.HelfgottMajor.Decomp526a (55s)
+✔ [9270/9372] Built LeanLab.HardyLittlewood1923.TheoremD (17s)
+⚠ [9271/9372] Built LeanLab.PNTPort.ZetaZeros.Perron1 (11s)
+✔ [9272/9372] Built LeanLab.HelfgottMajor.SPLIT_tail_mass_conj_shift (8.5s)
+✔ [9273/9372] Built LeanLab.PNTPort.ZetaZeros.LeftHalf (14s)
+✔ [9274/9372] Built LeanLab.HardyLittlewood1923.U1503LogDeriv (12s)
+✔ [9275/9381] Built LeanLab.HardyLittlewood1923.TheoremEStatements (6.4s)
+⚠ [9276/9381] Built LeanLab.HardyLittlewood1923.U1438Sing (8.5s)
+⚠ [9277/9381] Built LeanLab.Linnik.ExplicitFormula.Residues (10s)
+✔ [9278/9381] Built LeanLab.PNTPort.ZetaZeros.LeftLine (14s)
+✔ [9279/9384] Built LeanLab.HardyLittlewood1923.Count4 (9.3s)
+⚠ [9280/9385] Built LeanLab.HardyLittlewood1923.EulerE (18s)
+✔ [9281/9385] Built LeanLab.HardyLittlewood1923.TheoremC (25s)
+✔ [9282/9388] Built LeanLab.PNTPort.ExplicitPsi1.Edges (10s)
+✔ [9283/9392] Built LeanLab.HelfgottMajor.DQ6Decisions (8.6s)
+✔ [9284/9398] Built LeanLab.HardyLittlewood1923.TheoremBRec (9.0s)
+⚠ [9286/9399] Built LeanLab.HelfgottMajor.DQInitialSegmentBoundDecisions (17s)
+⚠ [9287/9399] Built LeanLab.HelfgottArcs.HeartHat (13s)
+⚠ [9288/9399] Built LeanLab.HelfgottMajor.S16PVTailWire (14s)
+info: LeanLab/HelfgottMajor/S16PVTailWire.lean:184:0: 'LeanLab.HelfgottMajor.S16PVTailWire.even_truncated' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/S16PVTailWire.lean:185:0: 'LeanLab.HelfgottMajor.S16PVTailWire.pomerance_even_case' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/S16PVTailWire.lean:186:0: 'LeanLab.HelfgottMajor.S16PVTailWire.odd_truncated' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/S16PVTailWire.lean:187:0: 'LeanLab.HelfgottMajor.S16PVTailWire.pomerance_odd_case' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/S16PVTailWire.lean:188:0: 'LeanLab.HelfgottMajor.S16PVTailWire.polya_vinogradov_4_20' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/S16PVTailWire.lean:189:0: 'LeanLab.HelfgottMajor.S16PVTailWire.pomerance_theorem_1' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [9289/9399] Built LeanLab.HelfgottMajor.Prep1121DIntegrable (26s)
+✔ [9290/9399] Built LeanLab.HelfgottMajor.Prep1121DTail (9.6s)
+⚠ [9291/9399] Built LeanLab.HardyLittlewood1923.TheoremE (40s)
+⚠ [9292/9399] Built LeanLab.HelfgottMajor.Prep1121A33Reduce (19s)
+info: LeanLab/HelfgottMajor/Prep1121A33Reduce.lean:249:0: 'LeanLab.HelfgottMajor.Prep1121A33Reduce.a33_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/Prep1121A33Reduce.lean:250:0: 'LeanLab.HelfgottMajor.Prep1121A33Reduce.helfgottA33_holds' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/Prep1121A33Reduce.lean:251:0: 'LeanLab.HelfgottMajor.Prep1121A33Reduce.initial_segment_bound_step' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+✔ [9293/9399] Built LeanLab.HardyLittlewood1923.TheoremB34 (11s)
+⚠ [9294/9399] Built LeanLab.HardyLittlewood1923.EulerR (6.8s)
+⚠ [9295/9399] Built LeanLab.HardyLittlewood1923.U1463Euler (6.7s)
+⚠ [9296/9399] Built LeanLab.HardyLittlewood1923.TheoremBAll (16s)
+⚠ [9297/9399] Built LeanLab.HardyLittlewood1923.TheoremBUnlike (3.9s)
+⚠ [9298/9399] Built LeanLab.HardyLittlewood1923.U1438TheoremA (5.4s)
+ℹ [9299/9399] Built LeanLab.HardyLittlewood1923.U1444PrintedA (5.4s)
+info: LeanLab/HardyLittlewood1923/U1444PrintedA.lean:110:0: 'LeanLab.HardyLittlewood1923.U1444.singR_three' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HardyLittlewood1923/U1444PrintedA.lean:111:0: 'LeanLab.HardyLittlewood1923.U1444.printedA_three_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HardyLittlewood1923/U1444PrintedA.lean:112:0: 'LeanLab.HardyLittlewood1923.U1444.theoremA3_of_printed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HardyLittlewood1923/U1444PrintedA.lean:113:0: 'LeanLab.HardyLittlewood1923.U1444.printedA3Bound_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [9300/9399] Built LeanLab.HardyLittlewood1923.U1438Circle (22s)
+⚠ [9301/9399] Built LeanLab.HardyLittlewood1923.U1453PrintedA3 (22s)
+info: LeanLab/HardyLittlewood1923/U1453PrintedA3.lean:546:0: 'LeanLab.HardyLittlewood1923.U1453.psiPowerLog_of_psiPower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HardyLittlewood1923/U1453PrintedA3.lean:547:0: 'LeanLab.HardyLittlewood1923.U1453.psiPowerLog_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HardyLittlewood1923/U1453PrintedA3.lean:548:0: 'LeanLab.HardyLittlewood1923.U1453.major_of_psiPowerLog' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HardyLittlewood1923/U1453PrintedA3.lean:549:0: 'LeanLab.HardyLittlewood1923.U1453.err_total17' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HardyLittlewood1923/U1453PrintedA3.lean:550:0: 'LeanLab.HardyLittlewood1923.U1453.r3_rate_of_psiPowerLog' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HardyLittlewood1923/U1453PrintedA3.lean:551:0: 'LeanLab.HardyLittlewood1923.U1453.nur3_rate_of_psiPowerLog' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HardyLittlewood1923/U1453PrintedA3.lean:552:0: 'LeanLab.HardyLittlewood1923.U1453.printedA3Bound_of_psiPowerLog' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: LeanLab/HardyLittlewood1923/U1453PrintedA3.lean:553:0: 'LeanLab.HardyLittlewood1923.U1453.printedA3_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HardyLittlewood1923/U1453PrintedA3.lean:554:0: 'LeanLab.HardyLittlewood1923.U1453.printedA3_upper_of_R' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [9302/9399] Built LeanLab.HardyLittlewood1923.U1463ThmA (21s)
+⚠ [9303/9399] Built LeanLab.HardyLittlewood1923.U1468SingR (6.2s)
+⚠ [9304/9399] Built LeanLab.HardyLittlewood1923.U1473Explicit (4.6s)
+info: LeanLab/HardyLittlewood1923/U1473Explicit.lean:272:0: 'LeanLab.HardyLittlewood1923.U1473.perChar_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HardyLittlewood1923/U1473Explicit.lean:273:0: 'LeanLab.HardyLittlewood1923.U1473.psiPowerLog_of_prim' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HardyLittlewood1923/U1473Explicit.lean:274:0: 'LeanLab.HardyLittlewood1923.U1473.LFunction_trivChar_two_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: LeanLab/HardyLittlewood1923/U1473Explicit.lean:275:0: 'LeanLab.HardyLittlewood1923.U1473.not_noZerosRight_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HardyLittlewood1923/U1473Explicit.lean:276:0: 'LeanLab.HardyLittlewood1923.U1473.explicitFormulaLog_of_prim' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: LeanLab/HardyLittlewood1923/U1473Explicit.lean:277:0: 'LeanLab.HardyLittlewood1923.U1473.printedA_form_all_U1473' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HardyLittlewood1923/U1473Explicit.lean:278:0: 'LeanLab.HardyLittlewood1923.U1473.noZerosRightPrim_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HardyLittlewood1923/U1473Explicit.lean:279:0: 'LeanLab.HardyLittlewood1923.U1473.psiChiPrimBound_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HardyLittlewood1923/U1473Explicit.lean:280:0: 'LeanLab.HardyLittlewood1923.U1473.explicitFormulaPrim_at_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+⚠ [9305/9399] Built LeanLab.HardyLittlewood1923.U1479Split (16s)
+ℹ [9306/9399] Built LeanLab.HardyLittlewood1923.U1482ZeroCount (7.5s)
+info: LeanLab/HardyLittlewood1923/U1482ZeroCount.lean:390:0: 'LeanLab.HardyLittlewood1923.U1482.fe_strip' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HardyLittlewood1923/U1482ZeroCount.lean:391:0: 'LeanLab.HardyLittlewood1923.U1482.G_analyticAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HardyLittlewood1923/U1482ZeroCount.lean:392:0: 'LeanLab.HardyLittlewood1923.U1482.mult_le_reflect' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HardyLittlewood1923/U1482ZeroCount.lean:393:0: 'LeanLab.HardyLittlewood1923.U1482.L_ord_ne_top' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HardyLittlewood1923/U1482ZeroCount.lean:394:0: 'LeanLab.HardyLittlewood1923.U1482.rw_count_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HardyLittlewood1923/U1482ZeroCount.lean:395:0: 'LeanLab.HardyLittlewood1923.U1482.log_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HardyLittlewood1923/U1482ZeroCount.lean:396:0: 'LeanLab.HardyLittlewood1923.U1482.zeroCountUnit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HardyLittlewood1923/U1482ZeroCount.lean:397:0: 'LeanLab.HardyLittlewood1923.U1482.printedA_form_all_U1482' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HardyLittlewood1923/U1482ZeroCount.lean:398:0: 'LeanLab.HardyLittlewood1923.U1482.mult_le_reflect_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+✔ [9307/9399] Built LeanLab.Linnik.ExplicitFormula.ZeroSum (16s)
+✔ [9308/9399] Built LeanLab.Linnik.ExplicitFormula.Heights (49s)
+⚠ [9309/9399] Built LeanLab.HelfgottMajor.SPLIT_tail_mass_window_nonneg_shift (157s)
+⚠ [9310/9399] Built LeanLab.HelfgottMajor.SPLIT_Gaussian123Base_tail_mass_of_corollary (15s)
+⚠ [9311/9399] Built LeanLab.HelfgottMajor.Gaussian123Base (6.8s)
+warning: LeanLab/HelfgottMajor/Gaussian123Base.lean:331:8: declaration uses `sorry`
+ℹ [9312/9399] Built LeanLab.HelfgottMajor.Lemma41Kernel669 (7.0s)
+info: LeanLab/HelfgottMajor/Lemma41Kernel669.lean:35:0: 'LeanLab.HelfgottMajor.MainLemma41Split123.tDerivWeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/Lemma41Kernel669.lean:36:0: 'LeanLab.HelfgottMajor.MainLemma41Split123.contMellin' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/Lemma41Kernel669.lean:37:0: 'LeanLab.HelfgottMajor.MainLemma41Split123.laurentC0' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/Lemma41Kernel669.lean:38:0: 'LeanLab.HelfgottMajor.MainLemma41Split123.contourIntegrand' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9313/9399] Built LeanLab.HelfgottMajor.MainA33Chain123 (8.9s)
+info: LeanLab/HelfgottMajor/MainA33Chain123.lean:235:0: 'LeanLab.HelfgottMajor.DQSaddleSegmentBound.saddle_segment_bound_twin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: LeanLab/HelfgottMajor/MainA33Chain123.lean:236:0: 'LeanLab.HelfgottMajor.DQInitialSegmentBound.initial_segment_bound_twin' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: LeanLab/HelfgottMajor/MainA33Chain123.lean:237:0: 'LeanLab.HelfgottMajor.Decomp511a.opposite_positive_contour_before_tail' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: LeanLab/HelfgottMajor/MainA33Chain123.lean:238:0: 'LeanLab.HelfgottMajor.MainA33Chain123.opposite_positive_contour_before_tail_of_A33' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: LeanLab/HelfgottMajor/MainA33Chain123.lean:239:0: 'LeanLab.HelfgottMajor.MainA33Chain123.opposite_contour_before_tail_of_A33' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: LeanLab/HelfgottMajor/MainA33Chain123.lean:240:0: 'LeanLab.HelfgottMajor.MainA33Chain123.opposite_sign_contour_of_A33' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: LeanLab/HelfgottMajor/MainA33Chain123.lean:241:0: 'LeanLab.HelfgottMajor.MainA33Chain123.opposite_pair_expansion_of_A33' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: LeanLab/HelfgottMajor/MainA33Chain123.lean:242:0: 'LeanLab.HelfgottMajor.MainA33Chain123.pair_expansion_of_A33' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/MainA33Chain123.lean:243:0: 'LeanLab.HelfgottMajor.MainA33Chain123.saddle_pair_expansion_of_A33' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: LeanLab/HelfgottMajor/MainA33Chain123.lean:244:0: 'LeanLab.HelfgottMajor.MainA33Chain123.corollary_from_saddle_pieces_of_A33' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: LeanLab/HelfgottMajor/MainA33Chain123.lean:245:0: 'LeanLab.HelfgottMajor.MainA33Chain123.corollary_3_2_k0_of_A33' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: LeanLab/HelfgottMajor/MainA33Chain123.lean:246:0: 'LeanLab.HelfgottMajor.MainA33Chain123.corollary_3_2_k0_of_A33_match' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+⚠ [9314/9399] Built LeanLab.HelfgottMajor.MainTail123 (11s)
+warning: LeanLab/HelfgottMajor/MainTail123.lean:203:8: declaration uses `sorry`
+info: LeanLab/HelfgottMajor/MainTail123.lean:245:0: 'LeanLab.HelfgottMajor.MainTail123.tail_mass_summable_of_book' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: LeanLab/HelfgottMajor/MainTail123.lean:246:0: 'LeanLab.HelfgottMajor.MainTail123.tail_mass_of_corollary_of_book' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+⚠ [9315/9399] Built LeanLab.HelfgottMajor.S11TailSplit (28s)
+warning: LeanLab/HelfgottMajor/S11TailSplit.lean:1056:8: declaration uses `sorry`
+info: LeanLab/HelfgottMajor/S11TailSplit.lean:1110:0: 'LeanLab.HelfgottMajor.S11TailSplit.tail_mass_of_corollary_S11' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+info: LeanLab/HelfgottMajor/S11TailSplit.lean:1111:0: 'LeanLab.HelfgottMajor.S11TailSplit.small_side_mass_le' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+info: LeanLab/HelfgottMajor/S11TailSplit.lean:1112:0: 'LeanLab.HelfgottMajor.S11TailSplit.small_side_pointwise' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/S11TailSplit.lean:1113:0: 'LeanLab.HelfgottMajor.S11TailSplit.smallEnv_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/S11TailSplit.lean:1114:0: 'LeanLab.HelfgottMajor.S11TailSplit.display_3_3' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9316/9399] Built LeanLab.HelfgottMajor.Prep1121TailRepair (22s)
+info: LeanLab/HelfgottMajor/Prep1121TailRepair.lean:773:0: 'LeanLab.HelfgottMajor.Prep1121TailRepair.tail_mass_bound_repaired' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: LeanLab/HelfgottMajor/Prep1121TailRepair.lean:774:0: 'LeanLab.HelfgottMajor.Prep1121TailRepair.count_increment_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/Prep1121TailRepair.lean:775:0: 'LeanLab.HelfgottMajor.Prep1121TailRepair.mass_le_tailEnv' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [9317/9399] Built LeanLab.HelfgottMajor.SPLIT_residue_log_derivative_bound (44s)
+warning: LeanLab/HelfgottMajor/SPLIT_residue_log_derivative_bound.lean:31:8: declaration uses `sorry`
+⚠ [9318/9399] Built LeanLab.HelfgottMajor.S11TailSmallLayer (9.8s)
+warning: LeanLab/HelfgottMajor/S11TailSmallLayer.lean:54:8: declaration uses `sorry`
+warning: LeanLab/HelfgottMajor/S11TailSmallLayer.lean:64:8: declaration uses `sorry`
+warning: LeanLab/HelfgottMajor/S11TailSmallLayer.lean:80:8: declaration uses `sorry`
+info: LeanLab/HelfgottMajor/S11TailSmallLayer.lean:132:0: 'LeanLab.HelfgottMajor.S11TailSmallLayer.smallEnvDeriv_nonneg' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: LeanLab/HelfgottMajor/S11TailSmallLayer.lean:133:0: 'LeanLab.HelfgottMajor.S11TailSmallLayer.lemma_4_3_small_env_layer' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+⚠ [9319/9399] Built LeanLab.HelfgottMajor.MiddleSlack123 (51s)
+⚠ [9320/9399] Built LeanLab.HelfgottMajor.S11TailLemma43 (15s)
+info: LeanLab/HelfgottMajor/S11TailLemma43.lean:684:0: 'LeanLab.HelfgottMajor.S11TailLemma43.conjEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/S11TailLemma43.lean:685:0: 'LeanLab.HelfgottMajor.S11TailLemma43.lower_to_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/S11TailLemma43.lean:686:0: 'LeanLab.HelfgottMajor.S11TailLemma43.lemma_4_3_small_env_S11' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+ℹ [9321/9399] Built LeanLab.HelfgottMajor.Prep1121TailReal (11s)
+info: LeanLab/HelfgottMajor/Prep1121TailReal.lean:313:0: 'LeanLab.HelfgottMajor.Prep1121TailReal.tail_mass_bound_repaired_real' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: LeanLab/HelfgottMajor/Prep1121TailReal.lean:314:0: 'LeanLab.HelfgottMajor.Prep1121TailReal.inv_eq_self_of_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/Prep1121TailReal.lean:315:0: 'LeanLab.HelfgottMajor.Prep1121TailReal.gammaFactor_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/Prep1121TailReal.lean:316:0: 'LeanLab.HelfgottMajor.Prep1121TailReal.differentiable_gammaFactor_inv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: LeanLab/HelfgottMajor/Prep1121TailReal.lean:317:0: 'LeanLab.HelfgottMajor.Prep1121TailReal.analyticAt_completed' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/Prep1121TailReal.lean:318:0: 'LeanLab.HelfgottMajor.Prep1121TailReal.LFunction_eventuallyEq' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: LeanLab/HelfgottMajor/Prep1121TailReal.lean:319:0: 'LeanLab.HelfgottMajor.Prep1121TailReal.order_LFunction_eq_completed' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: LeanLab/HelfgottMajor/Prep1121TailReal.lean:320:0: 'LeanLab.HelfgottMajor.Prep1121TailReal.completed_one_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/Prep1121TailReal.lean:321:0: 'LeanLab.HelfgottMajor.Prep1121TailReal.order_completed_le_one_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: LeanLab/HelfgottMajor/Prep1121TailReal.lean:322:0: 'LeanLab.HelfgottMajor.Prep1121TailReal.mult_one_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/Prep1121TailReal.lean:323:0: 'LeanLab.HelfgottMajor.Prep1121TailReal.LFunction_one_sub_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: LeanLab/HelfgottMajor/Prep1121TailReal.lean:324:0: 'LeanLab.HelfgottMajor.Prep1121TailReal.oneSubEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/Prep1121TailReal.lean:325:0: 'LeanLab.HelfgottMajor.Prep1121TailReal.pair_mass_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/Prep1121TailReal.lean:326:0: 'LeanLab.HelfgottMajor.Prep1121TailReal.two_mul_tsum_eq_tsum_add' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: LeanLab/HelfgottMajor/Prep1121TailReal.lean:327:0: 'LeanLab.HelfgottMajor.Prep1121TailReal.oneSubTail' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [9322/9399] Built LeanLab.HelfgottMajor.ResidueZeros123 (7.2s)
+✔ [9323/9399] Built LeanLab.HelfgottMajor.UpperTailCount748 (7.5s)
+ℹ [9324/9399] Built LeanLab.HelfgottMajor.S11TailWire (8.9s)
+info: LeanLab/HelfgottMajor/S11TailWire.lean:159:0: 'LeanLab.HelfgottMajor.S11TailWire.display_3_3_high' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/S11TailWire.lean:160:0: 'LeanLab.HelfgottMajor.S11TailWire.small_side_pointwise_high' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/S11TailWire.lean:161:0: 'LeanLab.HelfgottMajor.S11TailWire.small_side_mass_le_wired' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+info: LeanLab/HelfgottMajor/S11TailWire.lean:162:0: 'LeanLab.HelfgottMajor.S11TailWire.tail_mass_of_corollary_S11b' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+ℹ [9325/9399] Built LeanLab.HelfgottMajor.S11TailSmallProofs (13s)
+info: LeanLab/HelfgottMajor/S11TailSmallProofs.lean:449:0: 'LeanLab.HelfgottMajor.S11TailSmallProofs.smallEnv_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/S11TailSmallProofs.lean:450:0: 'LeanLab.HelfgottMajor.S11TailSmallProofs.hasDerivAt_neg_smallEnv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: LeanLab/HelfgottMajor/S11TailSmallProofs.lean:451:0: 'LeanLab.HelfgottMajor.S11TailSmallProofs.tendsto_neg_smallEnv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: LeanLab/HelfgottMajor/S11TailSmallProofs.lean:452:0: 'LeanLab.HelfgottMajor.S11TailSmallProofs.smallEnv_eq_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: LeanLab/HelfgottMajor/S11TailSmallProofs.lean:453:0: 'LeanLab.HelfgottMajor.S11TailSmallProofs.sqrt_le_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/S11TailSmallProofs.lean:454:0: 'LeanLab.HelfgottMajor.S11TailSmallProofs.smallEnv_le_tailEnv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: LeanLab/HelfgottMajor/S11TailSmallProofs.lean:455:0: 'LeanLab.HelfgottMajor.S11TailSmallProofs.continuousOn_smallEnv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: LeanLab/HelfgottMajor/S11TailSmallProofs.lean:456:0: 'LeanLab.HelfgottMajor.S11TailSmallProofs.integrable_smallEnv_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: LeanLab/HelfgottMajor/S11TailSmallProofs.lean:457:0: 'LeanLab.HelfgottMajor.S11TailSmallProofs.small_density_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/S11TailSmallProofs.lean:458:0: 'LeanLab.HelfgottMajor.S11TailSmallProofs.smallEnvDeriv_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/S11TailSmallProofs.lean:459:0: 'LeanLab.HelfgottMajor.S11TailSmallProofs.continuousOn_smallEnvDeriv' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: LeanLab/HelfgottMajor/S11TailSmallProofs.lean:460:0: 'LeanLab.HelfgottMajor.S11TailSmallProofs.integrable_smallEnvDeriv_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: LeanLab/HelfgottMajor/S11TailSmallProofs.lean:461:0: 'LeanLab.HelfgottMajor.S11TailSmallProofs.tendsto_smallEnv_mul' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: LeanLab/HelfgottMajor/S11TailSmallProofs.lean:462:0: 'LeanLab.HelfgottMajor.S11TailSmallProofs.small_ibp_main' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/S11TailSmallProofs.lean:463:0: 'LeanLab.HelfgottMajor.S11TailSmallProofs.small_ibp_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/S11TailSmallProofs.lean:464:0: 'LeanLab.HelfgottMajor.S11TailSmallProofs.small_ibp' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/S11TailSmallProofs.lean:465:0: 'LeanLab.HelfgottMajor.S11TailSmallProofs.lemma_4_3_small_env_proved' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+ℹ [9326/9399] Built LeanLab.HelfgottMajor.TailZeroShift1129 (11s)
+info: LeanLab/HelfgottMajor/TailZeroShift1129.lean:313:0: 'LeanLab.HelfgottMajor.TailZeroShift1129.tail_mass_bound_zero_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: LeanLab/HelfgottMajor/TailZeroShift1129.lean:314:0: 'LeanLab.HelfgottMajor.TailZeroShift1129.factorsThrough_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/TailZeroShift1129.lean:315:0: 'LeanLab.HelfgottMajor.TailZeroShift1129.isPrimitive_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/TailZeroShift1129.lean:316:0: 'LeanLab.HelfgottMajor.TailZeroShift1129.order_completed_inv_le_one_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: LeanLab/HelfgottMajor/TailZeroShift1129.lean:317:0: 'LeanLab.HelfgottMajor.TailZeroShift1129.mult_inv_one_sub' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/TailZeroShift1129.lean:318:0: 'LeanLab.HelfgottMajor.TailZeroShift1129.mult_one_sub_conj' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/TailZeroShift1129.lean:319:0: 'LeanLab.HelfgottMajor.TailZeroShift1129.LFunction_one_sub_conj_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: LeanLab/HelfgottMajor/TailZeroShift1129.lean:320:0: 'LeanLab.HelfgottMajor.TailZeroShift1129.gaussianMellin_zero_conj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: LeanLab/HelfgottMajor/TailZeroShift1129.lean:321:0: 'LeanLab.HelfgottMajor.TailZeroShift1129.norm_gaussianMellin_zero_conj' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: LeanLab/HelfgottMajor/TailZeroShift1129.lean:322:0: 'LeanLab.HelfgottMajor.TailZeroShift1129.oneSubConjTail' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/TailZeroShift1129.lean:323:0: 'LeanLab.HelfgottMajor.TailZeroShift1129.oneSubConjEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/TailZeroShift1129.lean:324:0: 'LeanLab.HelfgottMajor.TailZeroShift1129.pair_mass_le_zero_shift' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+✔ [9327/9399] Built LeanLab.HelfgottMajor.SplitGaussian123 (10s)
+ℹ [9328/9399] Built LeanLab.HelfgottMajor.S11TailFinal (6.0s)
+info: LeanLab/HelfgottMajor/S11TailFinal.lean:87:0: 'LeanLab.HelfgottMajor.S11TailFinal.small_side_mass_le_final' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+info: LeanLab/HelfgottMajor/S11TailFinal.lean:88:0: 'LeanLab.HelfgottMajor.S11TailFinal.tail_mass_of_corollary_S11c' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+✔ [9329/9399] Built LeanLab.HelfgottMajor.UpperWeightedTail748 (8.6s)
+✔ [9330/9399] Built LeanLab.HelfgottMajor.SPLIT_small_side_mass_of_book_765 (7.1s)
+⚠ [9331/9399] Built LeanLab.HelfgottMajor.Decomp269a (7.6s)
+✔ [9332/9399] Built LeanLab.HelfgottMajor.Gaussian123 (6.9s)
+⚠ [9333/9399] Built LeanLab.HelfgottMajor.DecompJ1124 (6.8s)
+⚠ [9334/9399] Built LeanLab.HelfgottMajor.Contour457 (7.1s)
+info: LeanLab/HelfgottMajor/Contour457.lean:106:0: 'LeanLab.HelfgottMajor.Contour457.norm_integral_mul_cpow_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/Contour457.lean:107:0: 'LeanLab.HelfgottMajor.Contour457.principal_contour_bound_of_L2' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+⚠ [9335/9399] Built LeanLab.HelfgottMajor.Residue309 (7.9s)
+✔ [9336/9399] Built LeanLab.HelfgottMajor.Gaussian269 (7.6s)
+⚠ [9337/9399] Built LeanLab.HelfgottMajor.SPLIT_explicit_formula_remainder_E (6.6s)
+info: LeanLab/HelfgottMajor/SPLIT_explicit_formula_remainder_E.lean:116:0: 'LeanLab.HelfgottMajor.DecompJ1124.explicit_formula_remainder_E_split' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+✔ [9338/9399] Built LeanLab.HelfgottMajor.Moment389 (7.3s)
+⚠ [9339/9399] Built LeanLab.HelfgottMajor.LogWeight457 (10s)
+info: LeanLab/HelfgottMajor/LogWeight457.lean:118:0: 'LeanLab.HelfgottMajor.LogWeight457.logarithmic_line_majorant' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: LeanLab/HelfgottMajor/LogWeight457.lean:119:0: 'LeanLab.HelfgottMajor.LogWeight457.principalLogWeight_continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: LeanLab/HelfgottMajor/LogWeight457.lean:120:0: 'LeanLab.HelfgottMajor.LogWeight457.principal_log_weight_memLp_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+⚠ [9340/9399] Built LeanLab.HelfgottMajor.Mellin389 (9.5s)
+⚠ [9341/9399] Built LeanLab.HelfgottMajor.Gaussian309 (8.2s)
+⚠ [9342/9399] Built LeanLab.HelfgottMajor.Norm389 (7.2s)
+⚠ [9343/9399] Built LeanLab.HelfgottMajor.Continuation457 (11s)
+info: LeanLab/HelfgottMajor/Continuation457.lean:223:0: 'LeanLab.HelfgottMajor.Continuation457.power_gaussian_hasDerivAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: LeanLab/HelfgottMajor/Continuation457.lean:224:0: 'LeanLab.HelfgottMajor.Continuation457.shifted_first_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/Continuation457.lean:225:0: 'LeanLab.HelfgottMajor.Continuation457.gaussian_mellin_differentiable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: LeanLab/HelfgottMajor/Continuation457.lean:226:0: 'LeanLab.HelfgottMajor.Continuation457.regular_numerator_continuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: LeanLab/HelfgottMajor/Continuation457.lean:227:0: 'LeanLab.HelfgottMajor.Continuation457.gaussian_mellin_recurrence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: LeanLab/HelfgottMajor/Continuation457.lean:228:0: 'LeanLab.HelfgottMajor.Continuation457.continuedGaussian_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9344/9399] Built LeanLab.HelfgottMajor.Weighted457 (9.3s)
+info: LeanLab/HelfgottMajor/Weighted457.lean:132:0: 'LeanLab.HelfgottMajor.Weighted457.weightedProfile_norm_sq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/Weighted457.lean:133:0: 'LeanLab.HelfgottMajor.Weighted457.weightedProfile_memLp_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/Weighted457.lean:134:0: 'LeanLab.HelfgottMajor.Weighted457.weightedProfile_integrable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: LeanLab/HelfgottMajor/Weighted457.lean:135:0: 'LeanLab.HelfgottMajor.Weighted457.weightedProfile_square_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: LeanLab/HelfgottMajor/Weighted457.lean:136:0: 'LeanLab.HelfgottMajor.Weighted457.weighted_line_eq_fourier' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/Weighted457.lean:137:0: 'LeanLab.HelfgottMajor.Weighted457.weighted_line_memLp_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/Weighted457.lean:138:0: 'LeanLab.HelfgottMajor.Weighted457.weighted_line_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [9345/9399] Built LeanLab.HelfgottMajor.LogDeriv309 (9.4s)
+⚠ [9346/9399] Built LeanLab.HelfgottMajor.Principal457 (6.1s)
+info: LeanLab/HelfgottMajor/Principal457.lean:99:0: 'LeanLab.HelfgottMajor.Principal457.zeta_logDeriv_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/Principal457.lean:100:0: 'LeanLab.HelfgottMajor.Principal457.principal_unshifted_residue' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: LeanLab/HelfgottMajor/Principal457.lean:101:0: 'LeanLab.HelfgottMajor.Principal457.principal_shifted_residue' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: LeanLab/HelfgottMajor/Principal457.lean:102:0: 'LeanLab.HelfgottMajor.Principal457.principal_gaussian_residue' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [9347/9399] Built LeanLab.HelfgottMajor.Route669 (6.7s)
+info: LeanLab/HelfgottMajor/Route669.lean:88:0: 'LeanLab.HelfgottMajor.Route669.mellin_tDerivWeight' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/Route669.lean:89:0: 'LeanLab.HelfgottMajor.Route669.contMellin_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/Route669.lean:90:0: 'LeanLab.HelfgottMajor.Route669.contMellin_eq_gaussianMellin' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/Route669.lean:91:0: 'LeanLab.HelfgottMajor.Route669.mellin_tDerivWeight_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/Route669.lean:93:0: 'LeanLab.HelfgottMajor.Route669.contMellin_residue_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/Route669.lean:94:0: 'LeanLab.HelfgottMajor.Route669.contMellin_differentiableAt' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [9348/9399] Built LeanLab.HelfgottMajor.Numerator457 (7.7s)
+info: LeanLab/HelfgottMajor/Numerator457.lean:82:0: 'LeanLab.HelfgottMajor.Numerator457.gaussian_numerator_L2' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [9349/9399] Built LeanLab.HelfgottMajor.Conjugate669 (6.4s)
+info: LeanLab/HelfgottMajor/Conjugate669.lean:51:0: 'LeanLab.HelfgottMajor.Conjugate669.LFunction_inv_eq_conj' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/Conjugate669.lean:52:0: 'LeanLab.HelfgottMajor.Conjugate669.logDeriv_inv_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [9350/9399] Built LeanLab.HelfgottMajor.Residue669 (7.4s)
+info: LeanLab/HelfgottMajor/Residue669.lean:74:0: 'LeanLab.HelfgottMajor.Residue669.residue_at_zero_conductor_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [9351/9399] Built LeanLab.HelfgottMajor.Laurent669 (10s)
+info: LeanLab/HelfgottMajor/Laurent669.lean:95:0: 'LeanLab.HelfgottMajor.Laurent669.gaussian_mellin_hasDerivAt_pos' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: LeanLab/HelfgottMajor/Laurent669.lean:97:0: 'LeanLab.HelfgottMajor.Laurent669.mellin_tDerivWeight_hasDerivAt_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: LeanLab/HelfgottMajor/Laurent669.lean:98:0: 'LeanLab.HelfgottMajor.Laurent669.contMellin_sub_pole_tendsto' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+⚠ [9352/9399] Built LeanLab.HelfgottMajor.Energy669 (10s)
+info: LeanLab/HelfgottMajor/Energy669.lean:124:0: 'LeanLab.HelfgottMajor.Energy669.gaussian_numerator_L2_sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/Energy669.lean:125:0: 'LeanLab.HelfgottMajor.Energy669.vertical_integral_bound_of_log_energy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+⚠ [9353/9399] Built LeanLab.HelfgottMajor.Prep1121VIBudget (11s)
+⚠ [9354/9399] Built LeanLab.HelfgottMajor.SPLIT_S16LargeSide_820 (28s)
+info: LeanLab/HelfgottMajor/SPLIT_S16LargeSide_820.lean:1323:0: 'LeanLab.HelfgottMajor.S16Split820.quartic_remainder_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/SPLIT_S16LargeSide_820.lean:1325:0: 'LeanLab.HelfgottMajor.S16Split820.gaussian_coefficient_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/SPLIT_S16LargeSide_820.lean:1327:0: 'LeanLab.HelfgottMajor.S16Split820.contour_coefficient_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/SPLIT_S16LargeSide_820.lean:1329:0: 'LeanLab.HelfgottMajor.S16Split820.saddle_height_tail_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/SPLIT_S16LargeSide_820.lean:1331:0: 'LeanLab.HelfgottMajor.S16Split820.zeta_weighted_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/SPLIT_S16LargeSide_820.lean:1333:0: 'LeanLab.HelfgottMajor.S16Split820.saddle_product_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/SPLIT_S16LargeSide_820.lean:1335:0: 'LeanLab.HelfgottMajor.S16Split820.saddle_geometry' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/SPLIT_S16LargeSide_820.lean:1337:0: 'LeanLab.HelfgottMajor.S16Split820.arctan_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/SPLIT_S16LargeSide_820.lean:1339:0: 'LeanLab.HelfgottMajor.S16Split820.arctan_tangent' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/SPLIT_S16LargeSide_820.lean:1341:0: 'LeanLab.HelfgottMajor.S16Split820.saddle_phase_drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/SPLIT_S16LargeSide_820.lean:1343:0: 'LeanLab.HelfgottMajor.S16Split820.off_saddle_error_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/SPLIT_S16LargeSide_820.lean:1345:0: 'LeanLab.HelfgottMajor.S16Split820.vertical_error_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/SPLIT_S16LargeSide_820.lean:1347:0: 'LeanLab.HelfgottMajor.S16Split820.gamma_strip_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/SPLIT_S16LargeSide_820.lean:1349:0: 'LeanLab.HelfgottMajor.S16Split820.vertical_gaussian_integral' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: LeanLab/HelfgottMajor/SPLIT_S16LargeSide_820.lean:1351:0: 'LeanLab.HelfgottMajor.S16Split820.vertical_mellin_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/SPLIT_S16LargeSide_820.lean:1353:0: 'LeanLab.HelfgottMajor.S16Split820.exists_saddle_with_phase' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/SPLIT_S16LargeSide_820.lean:1355:0: 'LeanLab.HelfgottMajor.S16Split820.paired_inverse_powers' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/SPLIT_S16LargeSide_820.lean:1357:0: 'LeanLab.HelfgottMajor.S16Split820.paired_vertical_weights' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/SPLIT_S16LargeSide_820.lean:1359:0: 'LeanLab.HelfgottMajor.S16Split820.twice_height_le_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/SPLIT_S16LargeSide_820.lean:1361:0: 'LeanLab.HelfgottMajor.S16Split820.far_phase_drop' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/SPLIT_S16LargeSide_820.lean:1363:0: 'LeanLab.HelfgottMajor.S16Split820.far_gaussian_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/SPLIT_S16LargeSide_820.lean:1365:0: 'LeanLab.HelfgottMajor.S16Split820.gaussian_half_moments' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/SPLIT_S16LargeSide_820.lean:1367:0: 'LeanLab.HelfgottMajor.S16Split820.gaussian_outer_budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/SPLIT_S16LargeSide_820.lean:1369:0: 'LeanLab.HelfgottMajor.S16Split820.paired_gaussian_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/SPLIT_S16LargeSide_820.lean:1371:0: 'LeanLab.HelfgottMajor.S16Split820.vertical_phase_integral' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/SPLIT_S16LargeSide_820.lean:1373:0: 'LeanLab.HelfgottMajor.S16Split820.vertical_integrand_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/SPLIT_S16LargeSide_820.lean:1375:0: 'LeanLab.HelfgottMajor.S16Split820.vertical_contour_norm' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/SPLIT_S16LargeSide_820.lean:1377:0: 'LeanLab.HelfgottMajor.S16Split820.opposite_mellin_positive' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/SPLIT_S16LargeSide_820.lean:1379:0: 'LeanLab.HelfgottMajor.S16Split820.reciprocal_printed_beta_gt_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: LeanLab/HelfgottMajor/SPLIT_S16LargeSide_820.lean:1381:0: 'LeanLab.HelfgottMajor.S16Split820.book_decay_small_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/SPLIT_S16LargeSide_820.lean:1383:0: 'LeanLab.HelfgottMajor.S16Split820.book_decay_zero_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/SPLIT_S16LargeSide_820.lean:1385:0: 'LeanLab.HelfgottMajor.S16Split820.book_decay_large_ratio' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/SPLIT_S16LargeSide_820.lean:1387:0: 'LeanLab.HelfgottMajor.S16Split820.book_decay_le_eighth' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/SPLIT_S16LargeSide_820.lean:1389:0: 'LeanLab.HelfgottMajor.S16Split820.small_ratio_exponent_normalization' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: LeanLab/HelfgottMajor/SPLIT_S16LargeSide_820.lean:1391:0: 'LeanLab.HelfgottMajor.S16Split820.zero_twist_relative_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/SPLIT_S16LargeSide_820.lean:1393:0: 'LeanLab.HelfgottMajor.S16Split820.zero_twist_asymptotic' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/SPLIT_S16LargeSide_820.lean:1395:0: 'LeanLab.HelfgottMajor.S16Split820.continued_mellin_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/SPLIT_S16LargeSide_820.lean:1397:0: 'LeanLab.HelfgottMajor.S16Split820.book_opposite_mellin_continued' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: LeanLab/HelfgottMajor/SPLIT_S16LargeSide_820.lean:1399:0: 'LeanLab.HelfgottMajor.S16Split820.continued_zero_twist_relative_error' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: LeanLab/HelfgottMajor/SPLIT_S16LargeSide_820.lean:1401:0: 'LeanLab.HelfgottMajor.S16Split820.continued_zero_twist_asymptotic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [9355/9399] Built LeanLab.HelfgottMajor.Decomp457b (31s)
+info: LeanLab/HelfgottMajor/Decomp457b.lean:60:0: 'LeanLab.HelfgottMajor.Decomp457b.principal_log_weight_L2' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/Decomp457b.lean:61:0: 'LeanLab.HelfgottMajor.Decomp457b.principal_log_weight_budget' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: LeanLab/HelfgottMajor/Decomp457b.lean:62:0: 'LeanLab.HelfgottMajor.Decomp457b.gaussian_numerator_L2' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/Decomp457b.lean:63:0: 'LeanLab.HelfgottMajor.Decomp457b.principal_contour_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [9356/9399] Built LeanLab.HelfgottMajor.S16LargeSide (37s)
+warning: LeanLab/HelfgottMajor/S16LargeSide.lean:1738:8: declaration uses `sorry`
+warning: LeanLab/HelfgottMajor/S16LargeSide.lean:1751:8: declaration uses `sorry`
+info: LeanLab/HelfgottMajor/S16LargeSide.lean:2270:0: 'LeanLab.HelfgottMajor.S16LargeSide.bookEnv_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/S16LargeSide.lean:2271:0: 'LeanLab.HelfgottMajor.S16LargeSide.large_side_pointwise' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/S16LargeSide.lean:2272:0: 'LeanLab.HelfgottMajor.S16LargeSide.large_mass_le_env_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/S16LargeSide.lean:2273:0: 'LeanLab.HelfgottMajor.S16LargeSide.not_primitive_mod_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/S16LargeSide.lean:2274:0: 'LeanLab.HelfgottMajor.S16LargeSide.large_side_mass_le_S16' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+info: LeanLab/HelfgottMajor/S16LargeSide.lean:2275:0: 'LeanLab.HelfgottMajor.S16LargeSide.tail_mass_of_corollary_S16' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+info: LeanLab/HelfgottMajor/S16LargeSide.lean:2276:0: 'LeanLab.HelfgottMajor.S16LargeSide.lemma_16_9_large_side' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+info: LeanLab/HelfgottMajor/S16LargeSide.lean:2277:0: 'LeanLab.HelfgottMajor.S16LargeSide.small_bound_zero_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [9357/9399] Built LeanLab.HelfgottMajor.SPLIT_bookEnv_pair_of_mellin (21s)
+ℹ [9358/9399] Built LeanLab.HelfgottMajor.S16SmallBound (27s)
+info: LeanLab/HelfgottMajor/S16SmallBound.lean:330:0: 'LeanLab.HelfgottMajor.S16SmallBound.exp_neg_50_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/S16SmallBound.lean:331:0: 'LeanLab.HelfgottMajor.S16SmallBound.smallEnv_le_exp' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/S16SmallBound.lean:332:0: 'LeanLab.HelfgottMajor.S16SmallBound.bookError_le_mainDensity' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: LeanLab/HelfgottMajor/S16SmallBound.lean:333:0: 'LeanLab.HelfgottMajor.S16SmallBound.expTail_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/S16SmallBound.lean:334:0: 'LeanLab.HelfgottMajor.S16SmallBound.smallBound_le_expTail' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/S16SmallBound.lean:335:0: 'LeanLab.HelfgottMajor.S16SmallBound.small_bound_zero_shift_proved' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+⚠ [9359/9399] Built LeanLab.HelfgottMajor.S16LargeCount (58s)
+warning: LeanLab/HelfgottMajor/S16LargeCount.lean:870:8: declaration uses `sorry`
+info: LeanLab/HelfgottMajor/S16LargeCount.lean:1047:0: 'LeanLab.HelfgottMajor.S16LargeCount.bookEnv_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/S16LargeCount.lean:1048:0: 'LeanLab.HelfgottMajor.S16LargeCount.large_hasSum_of_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/S16LargeCount.lean:1049:0: 'LeanLab.HelfgottMajor.S16LargeCount.large_hasSum_of_pos' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/S16LargeCount.lean:1050:0: 'LeanLab.HelfgottMajor.S16LargeCount.lemma_16_9_large_side_S16' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+info: LeanLab/HelfgottMajor/S16LargeCount.lean:1051:0: 'LeanLab.HelfgottMajor.S16LargeCount.lemma_16_9_large_side_zeta_S16' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+⚠ [9360/9399] Built LeanLab.HelfgottMajor.S16OneSided (22s)
+info: LeanLab/HelfgottMajor/S16OneSided.lean:429:0: 'LeanLab.HelfgottMajor.S16OneSided.hasDerivAt_main_add_log' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/S16OneSided.lean:430:0: 'LeanLab.HelfgottMajor.S16OneSided.countDensity_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/S16OneSided.lean:431:0: 'LeanLab.HelfgottMajor.S16OneSided.one_sided_of_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/S16OneSided.lean:432:0: 'LeanLab.HelfgottMajor.S16OneSided.lemma_16_9_one_sided_S16' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+info: LeanLab/HelfgottMajor/S16OneSided.lean:433:0: 'LeanLab.HelfgottMajor.S16OneSided.lemma_16_9_one_sided_zeta_S16' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+ℹ [9361/9399] Built LeanLab.HelfgottMajor.S16EnvMono (24s)
+info: LeanLab/HelfgottMajor/S16EnvMono.lean:353:0: 'LeanLab.HelfgottMajor.S16EnvMono.exp_E_antitone' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/S16EnvMono.lean:354:0: 'LeanLab.HelfgottMajor.S16EnvMono.bookEnv_antitone_S16' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [9362/9399] Built LeanLab.HelfgottMajor.SPLIT_principal_contour_identity (94s)
+info: LeanLab/HelfgottMajor/SPLIT_principal_contour_identity.lean:3499:0: 'LeanLab.HelfgottMajor.SPLIT_principal_contour_identity.principal_contour_identity_split' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: LeanLab/HelfgottMajor/SPLIT_principal_contour_identity.lean:3500:0: 'LeanLab.HelfgottMajor.SPLIT_principal_contour_identity.principal_contour_shift_two_to_minus_half' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: LeanLab/HelfgottMajor/SPLIT_principal_contour_identity.lean:3501:0: 'LeanLab.HelfgottMajor.SPLIT_principal_contour_identity.principal_contour_conductor_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: LeanLab/HelfgottMajor/SPLIT_principal_contour_identity.lean:3502:0: 'LeanLab.HelfgottMajor.SPLIT_principal_contour_identity.principal_prime_sum_mellin_contour' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+⚠ [9363/9399] Built LeanLab.HelfgottMajor.S16UpCount (10s)
+info: LeanLab/HelfgottMajor/S16UpCount.lean:187:0: 'LeanLab.HelfgottMajor.S16UpCount.filter_sum_le_bookCount_sub' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: LeanLab/HelfgottMajor/S16UpCount.lean:188:0: 'LeanLab.HelfgottMajor.S16UpCount.le_of_forall_gt_of_continuousAt' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: LeanLab/HelfgottMajor/S16UpCount.lean:189:0: 'LeanLab.HelfgottMajor.S16UpCount.continuousAt_bookMain' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/S16UpCount.lean:190:0: 'LeanLab.HelfgottMajor.S16UpCount.small_terms_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/S16UpCount.lean:191:0: 'LeanLab.HelfgottMajor.S16UpCount.up_count_le_S16' depends on axioms: [propext, sorryAx, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/S16UpCount.lean:192:0: 'LeanLab.HelfgottMajor.S16UpCount.up_count_le_zeta_S16' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+ℹ [9364/9399] Built LeanLab.HelfgottMajor.S16AbelProof (11s)
+info: LeanLab/HelfgottMajor/S16AbelProof.lean:123:0: 'LeanLab.HelfgottMajor.S16AbelProof.abel_antitone_le_S16' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9365/9399] Built LeanLab.HelfgottMajor.S16EnvRE (11s)
+info: LeanLab/HelfgottMajor/S16EnvRE.lean:129:0: 'LeanLab.HelfgottMajor.S16EnvRE.rE_mono_S16' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [9366/9399] Built LeanLab.HelfgottMajor.S16EnvProof (26s)
+info: LeanLab/HelfgottMajor/S16EnvProof.lean:225:0: 'LeanLab.HelfgottMajor.S16EnvProof.ups_gt_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/S16EnvProof.lean:226:0: 'LeanLab.HelfgottMajor.S16EnvProof.ups_mono' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/S16EnvProof.lean:227:0: 'LeanLab.HelfgottMajor.S16EnvProof.E_ge' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/S16EnvProof.lean:228:0: 'LeanLab.HelfgottMajor.S16EnvProof.bookEnv_integrable_S16' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [9367/9399] Built LeanLab.HelfgottMajor.LogResidue669 (9.2s)
+info: LeanLab/HelfgottMajor/LogResidue669.lean:301:0: 'LeanLab.HelfgottMajor.LogResidue669.completed_logDeriv_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/LogResidue669.lean:303:0: 'LeanLab.HelfgottMajor.LogResidue669.gammaFactor_logDeriv_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: LeanLab/HelfgottMajor/LogResidue669.lean:305:0: 'LeanLab.HelfgottMajor.LogResidue669.gammaFactor_regular_even' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: LeanLab/HelfgottMajor/LogResidue669.lean:307:0: 'LeanLab.HelfgottMajor.LogResidue669.gammaFactor_regular_odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/LogResidue669.lean:309:0: 'LeanLab.HelfgottMajor.LogResidue669.logDeriv_regular_limit' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [9368/9399] Built LeanLab.HelfgottMajor.S16LargeNumeric (80s)
+warning: LeanLab/HelfgottMajor/S16LargeNumeric.lean:1569:8: declaration uses `sorry`
+warning: LeanLab/HelfgottMajor/S16LargeNumeric.lean:1581:8: declaration uses `sorry`
+info: LeanLab/HelfgottMajor/S16LargeNumeric.lean:1637:0: 'LeanLab.HelfgottMajor.S16LargeNumeric.gaussTail_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/S16LargeNumeric.lean:1638:0: 'LeanLab.HelfgottMajor.S16LargeNumeric.expTail_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/S16LargeNumeric.lean:1639:0: 'LeanLab.HelfgottMajor.S16LargeNumeric.large_budget_numeric_S16' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+info: LeanLab/HelfgottMajor/S16LargeNumeric.lean:1640:0: 'LeanLab.HelfgottMajor.S16LargeNumeric.large_budget_numeric_zeta_S16' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+⚠ [9369/9399] Built LeanLab.HelfgottMajor.PrincipalRoute669 (7.0s)
+info: LeanLab/HelfgottMajor/PrincipalRoute669.lean:81:0: 'LeanLab.HelfgottMajor.PrincipalRoute669.small_disc_conductor_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: LeanLab/HelfgottMajor/PrincipalRoute669.lean:82:0: 'LeanLab.HelfgottMajor.PrincipalRoute669.contour_shift_conductor_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+✔ [9370/9399] Built LeanLab.HelfgottMajor.SPLIT_bookE_hasDerivAt (9.1s)
+⚠ [9371/9399] Built LeanLab.HelfgottMajor.CircleResidue669 (9.4s)
+info: LeanLab/HelfgottMajor/CircleResidue669.lean:156:0: 'LeanLab.HelfgottMajor.CircleResidue669.circle_residue_of_regular_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: LeanLab/HelfgottMajor/CircleResidue669.lean:158:0: 'LeanLab.HelfgottMajor.CircleResidue669.integrand_regular_limit' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: LeanLab/HelfgottMajor/CircleResidue669.lean:159:0: 'LeanLab.HelfgottMajor.CircleResidue669.residue_at_zero_general' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [9372/9399] Built LeanLab.HelfgottMajor.S16EnvLow (12s)
+info: LeanLab/HelfgottMajor/S16EnvLow.lean:247:0: 'LeanLab.HelfgottMajor.S16EnvLow.sqrt_exp_antitone_low_S16' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/S16EnvLow.lean:248:0: 'LeanLab.HelfgottMajor.S16EnvLow.rE_tangent' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/S16EnvLow.lean:249:0: 'LeanLab.HelfgottMajor.S16EnvLow.arccos_ups_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [9373/9399] Built LeanLab.HelfgottMajor.S16TailFinal (9.9s)
+info: LeanLab/HelfgottMajor/S16TailFinal.lean:191:0: 'LeanLab.HelfgottMajor.S16TailFinal.lemma_16_9_large_side_final' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+info: LeanLab/HelfgottMajor/S16TailFinal.lean:192:0: 'LeanLab.HelfgottMajor.S16TailFinal.lemma_16_9_large_side_zeta_final' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+info: LeanLab/HelfgottMajor/S16TailFinal.lean:193:0: 'LeanLab.HelfgottMajor.S16TailFinal.large_side_mass_le_final' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+info: LeanLab/HelfgottMajor/S16TailFinal.lean:194:0: 'LeanLab.HelfgottMajor.S16TailFinal.tail_mass_of_corollary_final' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+⚠ [9374/9399] Built LeanLab.HelfgottMajor.S16GaussTail (14s)
+info: LeanLab/HelfgottMajor/S16GaussTail.lean:194:0: 'LeanLab.HelfgottMajor.S16GaussTail.hasDerivAt_K' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/S16GaussTail.lean:195:0: 'LeanLab.HelfgottMajor.S16GaussTail.K_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/S16GaussTail.lean:196:0: 'LeanLab.HelfgottMajor.S16GaussTail.gauss_tail_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/S16GaussTail.lean:197:0: 'LeanLab.HelfgottMajor.S16GaussTail.gaussTail_lower_proved' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [9375/9399] Built LeanLab.HelfgottMajor.SPLIT_bookEnv_le_tangent (13s)
+⚠ [9376/9399] Built LeanLab.HelfgottMajor.Prep1121DCtDecay (21s)
+info: LeanLab/HelfgottMajor/Prep1121DCtDecay.lean:609:0: 'LeanLab.HelfgottMajor.Prep1121DCtDecay.contMellin_decay_strip_of_pieces' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: LeanLab/HelfgottMajor/Prep1121DCtDecay.lean:610:0: 'LeanLab.HelfgottMajor.Prep1121DCtDecay.line_two_continuous' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/Prep1121DCtDecay.lean:611:0: 'LeanLab.HelfgottMajor.Prep1121DCtDecay.line_two_integrable_of_pieces' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: LeanLab/HelfgottMajor/Prep1121DCtDecay.lean:612:0: 'LeanLab.HelfgottMajor.Prep1121DCtDecay.horiz_side_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/Prep1121DCtDecay.lean:613:0: 'LeanLab.HelfgottMajor.Prep1121DCtDecay.log_sq_ratio_tendsto' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/Prep1121DCtDecay.lean:614:0: 'LeanLab.HelfgottMajor.Prep1121DCtDecay.horizontal_tendsto_of_pieces' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: LeanLab/HelfgottMajor/Prep1121DCtDecay.lean:615:0: 'LeanLab.HelfgottMajor.Prep1121DCtDecay.zeroTerm_norm_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/Prep1121DCtDecay.lean:616:0: 'LeanLab.HelfgottMajor.Prep1121DCtDecay.zero_sum_summable_of_pieces' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+⚠ [9377/9399] Built LeanLab.HelfgottMajor.Prep1121ContourRect (23s)
+warning: LeanLab/HelfgottMajor/Prep1121ContourRect.lean:1019:8: declaration uses `sorry`
+info: LeanLab/HelfgottMajor/Prep1121ContourRect.lean:1231:0: 'LeanLab.HelfgottMajor.Prep1121ContourRect.rect_sides_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/Prep1121ContourRect.lean:1232:0: 'LeanLab.HelfgottMajor.Prep1121ContourRect.mem_rect' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/Prep1121ContourRect.lean:1233:0: 'LeanLab.HelfgottMajor.Prep1121ContourRect.rect_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [9378/9399] Built LeanLab.HelfgottMajor.SPLIT_book_tail_rates_pos (9.0s)
+⚠ [9379/9399] Built LeanLab.HelfgottMajor.S16TailClosed (7.8s)
+info: LeanLab/HelfgottMajor/S16TailClosed.lean:162:0: 'LeanLab.HelfgottMajor.S16TailClosed.large_budget_numeric_closed' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+info: LeanLab/HelfgottMajor/S16TailClosed.lean:163:0: 'LeanLab.HelfgottMajor.S16TailClosed.large_budget_numeric_zeta_closed' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+info: LeanLab/HelfgottMajor/S16TailClosed.lean:164:0: 'LeanLab.HelfgottMajor.S16TailClosed.large_side_mass_le_closed' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+info: LeanLab/HelfgottMajor/S16TailClosed.lean:165:0: 'LeanLab.HelfgottMajor.S16TailClosed.tail_mass_of_corollary_closed' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+✔ [9380/9399] Built LeanLab.HelfgottMajor.SPLIT_book_tail_pair_prefactor (17s)
+⚠ [9381/9399] Built LeanLab.HelfgottMajor.Prep1121ContourShift (7.9s)
+info: LeanLab/HelfgottMajor/Prep1121ContourShift.lean:283:0: 'LeanLab.HelfgottMajor.Prep1121ContourShift.line_two_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/Prep1121ContourShift.lean:284:0: 'LeanLab.HelfgottMajor.Prep1121ContourShift.line_minus_half_integrable' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: LeanLab/HelfgottMajor/Prep1121ContourShift.lean:285:0: 'LeanLab.HelfgottMajor.Prep1121ContourShift.small_disc' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/Prep1121ContourShift.lean:286:0: 'LeanLab.HelfgottMajor.Prep1121ContourShift.rect_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/Prep1121ContourShift.lean:287:0: 'LeanLab.HelfgottMajor.Prep1121ContourShift.zero_sum_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/Prep1121ContourShift.lean:288:0: 'LeanLab.HelfgottMajor.Prep1121ContourShift.low_zeros_tendsto' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: LeanLab/HelfgottMajor/Prep1121ContourShift.lean:289:0: 'LeanLab.HelfgottMajor.Prep1121ContourShift.contour_shift_of_leaves' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+✔ [9382/9399] Built LeanLab.HelfgottMajor.SPLIT_book_tail_pair_integral_lower (9.6s)
+⚠ [9383/9399] Built LeanLab.HelfgottMajor.SPLIT_bookEnv_integral_le (9.6s)
+⚠ [9384/9399] Built LeanLab.HelfgottMajor.S16TailWired (9.5s)
+info: LeanLab/HelfgottMajor/S16TailWired.lean:390:0: 'LeanLab.HelfgottMajor.S16TailWired.exp_E_antitone_wired' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/S16TailWired.lean:391:0: 'LeanLab.HelfgottMajor.S16TailWired.bookEnv_antitone_wired' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/S16TailWired.lean:392:0: 'LeanLab.HelfgottMajor.S16TailWired.one_sided_of_count_wired' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/S16TailWired.lean:393:0: 'LeanLab.HelfgottMajor.S16TailWired.lemma_16_9_one_sided_wired' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+info: LeanLab/HelfgottMajor/S16TailWired.lean:394:0: 'LeanLab.HelfgottMajor.S16TailWired.lemma_16_9_one_sided_zeta_wired' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+info: LeanLab/HelfgottMajor/S16TailWired.lean:395:0: 'LeanLab.HelfgottMajor.S16TailWired.lemma_16_9_large_side_wired' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+info: LeanLab/HelfgottMajor/S16TailWired.lean:396:0: 'LeanLab.HelfgottMajor.S16TailWired.lemma_16_9_large_side_zeta_wired' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+info: LeanLab/HelfgottMajor/S16TailWired.lean:397:0: 'LeanLab.HelfgottMajor.S16TailWired.large_side_mass_le_wired' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+info: LeanLab/HelfgottMajor/S16TailWired.lean:398:0: 'LeanLab.HelfgottMajor.S16TailWired.tail_mass_of_corollary_wired' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+⚠ [9385/9399] Built LeanLab.HelfgottMajor.MainLemma41Split123 (8.5s)
+info: LeanLab/HelfgottMajor/MainLemma41Split123.lean:299:0: 'LeanLab.HelfgottMajor.MainLemma41Split123.residue_at_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [9386/9399] Built LeanLab.HelfgottMajor.SPLIT_book_tail_pair_budget (7.5s)
+✔ [9387/9399] Built LeanLab.HelfgottMajor.Lemma41Leaf123 (4.1s)
+✔ [9388/9399] Built LeanLab.HelfgottMajor.SPLIT_tail_mass_of_book_count_and_mellin (6.0s)
+⚠ [9389/9399] Built LeanLab.HelfgottMajor.Lemma41Corrected123 (11s)
+⚠ [9390/9399] Built LeanLab.HelfgottMajor.Lemma41Frontier1122 (18s)
+info: LeanLab/HelfgottMajor/Lemma41Frontier1122.lean:719:0: 'LeanLab.HelfgottMajor.Lemma41Frontier1122.contour_shift_wired' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: LeanLab/HelfgottMajor/Lemma41Frontier1122.lean:720:0: 'LeanLab.HelfgottMajor.Lemma41Frontier1122.piece_00_wired' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/Lemma41Frontier1122.lean:721:0: 'LeanLab.HelfgottMajor.Lemma41Frontier1122.piece_01_wired' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/Lemma41Frontier1122.lean:722:0: 'LeanLab.HelfgottMajor.Lemma41Frontier1122.piece_02_wired' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/Lemma41Frontier1122.lean:723:0: 'LeanLab.HelfgottMajor.Lemma41Frontier1122.piece_03_wired' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/Lemma41Frontier1122.lean:724:0: 'LeanLab.HelfgottMajor.Lemma41Frontier1122.piece_04_wired' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/Lemma41Frontier1122.lean:725:0: 'LeanLab.HelfgottMajor.Lemma41Frontier1122.piece_05_wired' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/Lemma41Frontier1122.lean:726:0: 'LeanLab.HelfgottMajor.Lemma41Frontier1122.piece_06_wired' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/Lemma41Frontier1122.lean:727:0: 'LeanLab.HelfgottMajor.Lemma41Frontier1122.sum_low_wired' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/Lemma41Frontier1122.lean:728:0: 'LeanLab.HelfgottMajor.Lemma41Frontier1122.half_le_wired' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/Lemma41Frontier1122.lean:729:0: 'LeanLab.HelfgottMajor.Lemma41Frontier1122.certified_integral_wired' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: LeanLab/HelfgottMajor/Lemma41Frontier1122.lean:730:0: 'LeanLab.HelfgottMajor.Lemma41Frontier1122.log_energy_wired' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/Lemma41Frontier1122.lean:731:0: 'LeanLab.HelfgottMajor.Lemma41Frontier1122.vertical_integral_bound_wired' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: LeanLab/HelfgottMajor/Lemma41Frontier1122.lean:732:0: 'LeanLab.HelfgottMajor.Lemma41Frontier1122.lemma_4_1_gaussian_corrected_frontier' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+⚠ [9391/9399] Built LeanLab.HelfgottMajor.MainPV123 (9.5s)
+info: LeanLab/HelfgottMajor/MainPV123.lean:131:0: 'LeanLab.HelfgottMajor.MainPV123.charSumMax_le_of_PV' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/MainPV123.lean:132:0: 'LeanLab.HelfgottMajor.MainPV123.log_derivative_norm_le_of_zeros_of_PV' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: LeanLab/HelfgottMajor/MainPV123.lean:133:0: 'LeanLab.HelfgottMajor.MainPV123.residue_log_derivative_bound_of_zeros_of_PV' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: LeanLab/HelfgottMajor/MainPV123.lean:134:0: 'LeanLab.HelfgottMajor.MainPV123.residue_main_conj_bound_of_zeros_of_PV' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+⚠ [9392/9399] Built LeanLab.HelfgottMajor.Decomp123 (12s)
+✔ [9393/9399] Built LeanLab.HelfgottMajor.FALSE_Gaussian123Base_lemma_4_1_gaussian (9.6s)
+ℹ [9394/9399] Built LeanLab.HelfgottMajor.MainAssemblyParts123 (5.9s)
+info: LeanLab/HelfgottMajor/MainAssemblyParts123.lean:205:0: 'LeanLab.HelfgottMajor.MainAssemblyParts123.theorem_1_1_of_parts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+⚠ [9395/9399] Built LeanLab.HelfgottMajor.S16MainFrontier (5.1s)
+info: LeanLab/HelfgottMajor/S16MainFrontier.lean:231:0: 'LeanLab.HelfgottMajor.S16MainFrontier.charSumMax_le_frontier_S16' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: LeanLab/HelfgottMajor/S16MainFrontier.lean:232:0: 'LeanLab.HelfgottMajor.S16MainFrontier.log_derivative_norm_le_of_zeros_frontier_S16' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: LeanLab/HelfgottMajor/S16MainFrontier.lean:233:0: 'LeanLab.HelfgottMajor.S16MainFrontier.residue_log_derivative_bound_of_zeros_frontier_S16' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: LeanLab/HelfgottMajor/S16MainFrontier.lean:234:0: 'LeanLab.HelfgottMajor.S16MainFrontier.residue_main_conj_bound_of_zeros_frontier_S16' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: LeanLab/HelfgottMajor/S16MainFrontier.lean:235:0: 'LeanLab.HelfgottMajor.S16MainFrontier.explicit_formula_remainder_corrected_frontier_S16' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: LeanLab/HelfgottMajor/S16MainFrontier.lean:236:0: 'LeanLab.HelfgottMajor.S16MainFrontier.gaussian_explicit_estimate_corrected_frontier_S16' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+info: LeanLab/HelfgottMajor/S16MainFrontier.lean:237:0: 'LeanLab.HelfgottMajor.S16MainFrontier.gaussian_explicit_estimate_frontier_S16' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+info: LeanLab/HelfgottMajor/S16MainFrontier.lean:238:0: 'LeanLab.HelfgottMajor.S16MainFrontier.theorem_1_1_frontier_S16' depends on axioms: [propext,
+ sorryAx,
+ Classical.choice,
+ Quot.sound]
+⚠ [9396/9399] Built LeanLab.HelfgottMajor.MainBook123 (31s)
+info: LeanLab/HelfgottMajor/MainBook123.lean:383:0: 'LeanLab.HelfgottMajor.MainBook123.zero_count_two_sided_of_book' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: LeanLab/HelfgottMajor/MainBook123.lean:384:0: 'LeanLab.HelfgottMajor.MainBook123.very_low_mass_bound_of_book' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: LeanLab/HelfgottMajor/MainBook123.lean:385:0: 'LeanLab.HelfgottMajor.MainBook123.signed_count_bound_of_book' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: LeanLab/HelfgottMajor/MainBook123.lean:386:0: 'LeanLab.HelfgottMajor.MainBook123.middle_mass_bound_slack_of_book' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: LeanLab/HelfgottMajor/MainBook123.lean:387:0: 'LeanLab.HelfgottMajor.MainBook123.low_zero_bound_slack_of_book' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+ℹ [9397/9399] Built LeanLab.HelfgottMajor.MainAssembly123 (3.6s)
+info: LeanLab/HelfgottMajor/MainAssembly123.lean:66:0: 'LeanLab.HelfgottMajor.MainAssembly123.theorem_1_1_of_named' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: LeanLab/HelfgottMajor/MainAssembly123.lean:67:0: 'LeanLab.HelfgottMajor.MainAssembly123.tail_mass_of_corollary_of_book_and_leaf' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+✔ [9398/9399] Built LeanLab.HelfgottMajor.SPLIT_tail_mass_of_book_zero_count (3.6s)
+ℹ [9399/9399] Built Papers.HelfgottMajorArcs (3.5s)
+info: Papers/HelfgottMajorArcs.lean:12:0: HelfgottMajor.SplitGaussian123.major_arcs_of_book_zero_count : HelfgottMajor.MainHyps123.BookZeroCount →
+info: Papers/HelfgottMajorArcs.lean:13:0: 'LeanLab.HelfgottMajor.SplitGaussian123.major_arcs_of_book_zero_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Papers/HelfgottMajorArcs.lean:14:0: 'LeanLab.HelfgottMajor.SplitGaussian123.book_mellin_opposite_sign_closed_strip' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Papers/HelfgottMajorArcs.lean:15:0: 'LeanLab.HelfgottMajor.printed_gaussian_lemma_4_1_false' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Papers/HelfgottMajorArcs.lean:16:0: 'LeanLab.HelfgottMajor.Lemma41Frontier1122.lemma_4_1_gaussian_corrected_frontier' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Papers/HelfgottMajorArcs.lean:17:0: 'LeanLab.HelfgottMajor.S16MainFrontier.explicit_formula_remainder_corrected_frontier_S16' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Papers/HelfgottMajorArcs.lean:18:0: 'LeanLab.HelfgottMajor.MainBook123.low_zero_bound_slack_of_book' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Papers/HelfgottMajorArcs.lean:19:0: 'LeanLab.HelfgottMajor.SplitGaussian123.tail_mass_of_book_zero_count' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: Papers/HelfgottMajorArcs.lean:20:0: 'LeanLab.HelfgottMajor.Lemma41Terms.printed_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Papers/HelfgottMajorArcs.lean:21:0: 'LeanLab.HelfgottMajor.Lemma41Terms.printed_is_swap' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Papers/HelfgottMajorArcs.lean:22:0: 'LeanLab.HelfgottMajor.Lemma41Terms.repaired' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Papers/HelfgottMajorArcs.lean:23:0: 'LeanLab.HelfgottMajor.Lemma41Terms.repaired_R' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Papers/HelfgottMajorArcs.lean:24:0: 'LeanLab.HelfgottMajor.Lemma41Terms.sec46_repaired' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Papers/HelfgottMajorArcs.lean:25:0: 'LeanLab.HelfgottMajor.Lemma41Terms.thm11_survives' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Papers/HelfgottMajorArcs.lean:26:0: 'LeanLab.HelfgottArcs.remark_fails_at_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Papers/HelfgottMajorArcs.lean:27:0: 'LeanLab.HelfgottArcs.fhat_etaHeart_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: Papers/HelfgottMajorArcs.lean:29:0: GRHComputations.platt : GRHComputations.GRHCheck 400000 GRHComputations.t0
+info: Papers/HelfgottMajorArcs.lean:30:0: HelfgottArcs.helfgottInput : HelfgottArcs.HelfgottInput
+info: Papers/HelfgottMajorArcs.lean:31:0: @HelfgottMajor.ZeroCount1623.book_zero_count : ∀ {q : ℕ} [inst : NeZero q] (χ : DirichletCharacter ℂ q),
+info: Papers/HelfgottMajorArcs.lean:32:0: HelfgottArcs.major_1_1 : HelfgottArcs.HelfgottInput →
+info: Papers/HelfgottMajorArcs.lean:33:0: HelfgottArcs.major_1_1' : ∀ (x : ℝ),
+Build completed successfully (9399 jobs).
