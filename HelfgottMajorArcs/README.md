@@ -1,6 +1,6 @@
 # Lean code for "On the proof of Theorem 1.1 of Helfgott's Major arcs for Goldbach's problem"
 
-Zenodo doi 10.5281/zenodo.25163290. The 353 files under `LeanLab/` are byte for byte copies of the files in the private working lab, with the same paths and module names. Build with `lake exe cache get` and `lake build` in this directory, Lean and Mathlib v4.35.0.
+Zenodo doi 10.5281/zenodo.25163290. The 353 files under `LeanLab/` are byte for byte copies of the files in the private working lab, with the same paths and module names. One exception: in `LeanLab/HelfgottMajor/S16PVTailWire.lean` one `example` that compared two statement types is replaced by a comment, since the module it named is not imported; no theorem changed. Build with `lake exe cache get` and `lake build` in this directory, Lean and Mathlib v4.35.0.
 
 What is proved: `LeanLab.HelfgottMajor.SplitGaussian123.major_arcs_of_book_zero_count : BookZeroCount -> Theorem11`, that is, Theorem 1.1 of arXiv:1305.2897v4 from two cited inputs taken as hypotheses: Platt's GRH verification, `HelfgottInput`, inside `Theorem11`, and the zero count (3.95) of Helfgott's book, `BookZeroCount`. Also proved: `LeanLab.HelfgottMajor.printed_gaussian_lemma_4_1_false`, the counterexample to the printed Lemma 4.1, the corrected lemma, and the repair of Proposition 4.6 in `LeanLab/HelfgottMajor/Lemma41Terms.lean`.
 

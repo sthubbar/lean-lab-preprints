@@ -156,8 +156,7 @@ theorem polya_vinogradov_4_20 {q : ℕ} [NeZero q] (χ : DirichletCharacter ℂ 
       (LeanLab.HelfgottMajor.PV420Split1122.gauss_twist_odd hχ h)
       (LeanLab.HelfgottMajor.PV420Split1122.norm_gauss hχ) h 1 n
 
-example : type_of% @polya_vinogradov_4_20 =
-    type_of% @LeanLab.HelfgottMajor.PolyaVinogradov123.polya_vinogradov_4_20 := rfl
+-- Public copy: a type comparison with PolyaVinogradov123 stood here; that module is not imported.
 
 /-- Pomerance 2011, Integers 11A, Article 19, Theorem 1, page 3, for every interval [M, N] of
 natural numbers. Repair copy of `PomeranceThm1_1122.pomerance_theorem_1`, file
